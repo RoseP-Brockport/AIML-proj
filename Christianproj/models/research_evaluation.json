@@ -1,0 +1,283 @@
+{
+  "cases": [
+    {
+      "case": "01_blurry_dull",
+      "style_profile": "clean_professional",
+      "A_original": {
+        "total_score": 0.5635,
+        "cnn_clean": 0.0203,
+        "sharpness": 0.952,
+        "noise": 0.036
+      },
+      "B_fixed_filter": {
+        "total_score": 0.5557,
+        "P": 0.9934,
+        "cnn_clean": 0.0188,
+        "sharpness": 1.571,
+        "noise": 0.05,
+        "rejected_by_guard": false,
+        "latency_s": 0.071
+      },
+      "C_heuristic_only": {
+        "total_score": 0.5738,
+        "P": 0.9964,
+        "cnn_clean": 0.0159,
+        "kept_original": false,
+        "selected": "sharpen_2",
+        "latency_s": 0.925
+      },
+      "D_cnn_guided": {
+        "total_score": 0.5738,
+        "P": 0.9964,
+        "cnn_clean": 0.0159,
+        "kept_original": false,
+        "selected": "sharpen_2",
+        "latency_s": 0.84
+      },
+      "E_style_aware_cnn": {
+        "total_score": 0.5732,
+        "P": 0.9965,
+        "cnn_clean": 0.0159,
+        "kept_original": false,
+        "selected": "sharpen_2",
+        "comp_before": null,
+        "comp_after": null,
+        "latency_s": 0.858
+      }
+    },
+    {
+      "case": "02_noisy",
+      "style_profile": "clean_professional",
+      "A_original": {
+        "total_score": 0.6946,
+        "cnn_clean": 0.0018,
+        "sharpness": 5375.956,
+        "noise": 15.001
+      },
+      "B_fixed_filter": {
+        "total_score": 0.6809,
+        "P": 0.981,
+        "cnn_clean": 0.0,
+        "sharpness": 12046.483,
+        "noise": 22.624,
+        "rejected_by_guard": false,
+        "latency_s": 0.089
+      },
+      "C_heuristic_only": {
+        "total_score": 0.6924,
+        "P": 0.9948,
+        "cnn_clean": 0.0473,
+        "kept_original": false,
+        "selected": "denoise_cons",
+        "latency_s": 1.858
+      },
+      "D_cnn_guided": {
+        "total_score": 0.6946,
+        "P": 1.0,
+        "cnn_clean": 0.0058,
+        "kept_original": true,
+        "selected": "orig",
+        "latency_s": 1.857
+      },
+      "E_style_aware_cnn": {
+        "total_score": 0.6946,
+        "P": 1.0,
+        "cnn_clean": 0.0058,
+        "kept_original": true,
+        "selected": "orig",
+        "comp_before": null,
+        "comp_after": null,
+        "latency_s": 1.394
+      }
+    },
+    {
+      "case": "03_jpeg_artifacts",
+      "style_profile": "clean_professional",
+      "A_original": {
+        "total_score": 0.605,
+        "cnn_clean": 0.0326,
+        "sharpness": 72.482,
+        "noise": 0.147
+      },
+      "B_fixed_filter": {
+        "total_score": 0.5968,
+        "P": 0.9322,
+        "cnn_clean": 0.0309,
+        "sharpness": 161.373,
+        "noise": 0.239,
+        "rejected_by_guard": false,
+        "latency_s": 0.06
+      },
+      "C_heuristic_only": {
+        "total_score": 0.6213,
+        "P": 0.9952,
+        "cnn_clean": 0.0313,
+        "kept_original": false,
+        "selected": "sharpen_2",
+        "latency_s": 1.039
+      },
+      "D_cnn_guided": {
+        "total_score": 0.6213,
+        "P": 0.9952,
+        "cnn_clean": 0.0313,
+        "kept_original": false,
+        "selected": "sharpen_2",
+        "latency_s": 0.868
+      },
+      "E_style_aware_cnn": {
+        "total_score": 0.6217,
+        "P": 0.9956,
+        "cnn_clean": 0.0308,
+        "kept_original": false,
+        "selected": "sharpen_2",
+        "comp_before": null,
+        "comp_after": null,
+        "latency_s": 1.195
+      }
+    },
+    {
+      "case": "04_clean_original",
+      "style_profile": "preserve_original",
+      "A_original": {
+        "total_score": 0.7872,
+        "cnn_clean": 0.5048,
+        "sharpness": 229.514,
+        "noise": 0.276
+      },
+      "B_fixed_filter": {
+        "total_score": 0.8064,
+        "P": 0.9897,
+        "cnn_clean": 0.6687,
+        "sharpness": 509.699,
+        "noise": 0.44,
+        "rejected_by_guard": false,
+        "latency_s": 0.114
+      },
+      "C_heuristic_only": {
+        "total_score": 0.7889,
+        "P": 0.9922,
+        "cnn_clean": 0.5457,
+        "kept_original": false,
+        "selected": "cons_tone",
+        "latency_s": 0.835
+      },
+      "D_cnn_guided": {
+        "total_score": 0.7889,
+        "P": 0.9922,
+        "cnn_clean": 0.5457,
+        "kept_original": false,
+        "selected": "cons_tone",
+        "latency_s": 0.931
+      },
+      "E_style_aware_cnn": {
+        "total_score": 0.7872,
+        "P": 1.0,
+        "cnn_clean": 0.5048,
+        "kept_original": true,
+        "selected": "orig",
+        "comp_before": null,
+        "comp_after": null,
+        "latency_s": 0.402
+      }
+    },
+    {
+      "case": "05_artistic_grain",
+      "style_profile": "grunge_experimental",
+      "A_original": {
+        "total_score": 0.7496,
+        "cnn_clean": 0.0148,
+        "sharpness": 3531.136,
+        "noise": 8.623
+      },
+      "B_fixed_filter": {
+        "total_score": 0.7589,
+        "P": 0.9826,
+        "cnn_clean": 0.0007,
+        "sharpness": 8567.896,
+        "noise": 13.725,
+        "rejected_by_guard": false,
+        "latency_s": 0.085
+      },
+      "C_heuristic_only": {
+        "total_score": 0.7496,
+        "P": 1.0,
+        "cnn_clean": 0.0754,
+        "kept_original": true,
+        "selected": "orig",
+        "latency_s": 1.819
+      },
+      "D_cnn_guided": {
+        "total_score": 0.7477,
+        "P": 0.9917,
+        "cnn_clean": 0.8041,
+        "kept_original": false,
+        "selected": "denoise_bal",
+        "latency_s": 1.749
+      },
+      "E_style_aware_cnn": {
+        "total_score": 0.7531,
+        "P": 0.9865,
+        "cnn_clean": 0.0293,
+        "kept_original": false,
+        "selected": "bal_refine",
+        "comp_before": null,
+        "comp_after": null,
+        "latency_s": 1.488
+      }
+    },
+    {
+      "case": "06_layered_offcenter",
+      "style_profile": "clean_professional",
+      "A_original": {
+        "total_score": 0.6406,
+        "cnn_clean": 0.0207,
+        "sharpness": 37.668,
+        "noise": 0.127
+      },
+      "B_fixed_filter": {
+        "total_score": 0.6395,
+        "P": 0.9942,
+        "cnn_clean": 0.0219,
+        "sharpness": 43.763,
+        "noise": 0.14,
+        "rejected_by_guard": false,
+        "latency_s": 0.074
+      },
+      "C_heuristic_only": {
+        "total_score": 0.6304,
+        "P": 0.9958,
+        "cnn_clean": 0.0301,
+        "kept_original": false,
+        "selected": "sharpen_2",
+        "latency_s": 0.959
+      },
+      "D_cnn_guided": {
+        "total_score": 0.6304,
+        "P": 0.9958,
+        "cnn_clean": 0.0301,
+        "kept_original": false,
+        "selected": "sharpen_2",
+        "latency_s": 0.986
+      },
+      "E_style_aware_cnn": {
+        "total_score": 0.6375,
+        "P": 0.9325,
+        "cnn_clean": 0.085,
+        "kept_original": false,
+        "selected": "comp_bal_0",
+        "comp_before": 0.6368,
+        "comp_after": 0.785,
+        "latency_s": 1.207
+      }
+    }
+  ],
+  "aggregates": {
+    "mean_score_A_original": 0.6734,
+    "mean_score_B_fixed": 0.673,
+    "mean_score_C_heuristic": 0.6761,
+    "mean_score_D_cnn": 0.6761,
+    "mean_score_E_style_cnn": 0.6779,
+    "fixed_filter_guard_rejections": 0
+  },
+  "limitations_note": "Heuristic scores measure technical/CV/composition proxies, not validated human aesthetic preference. On clean or intentionally stylized inputs, retaining Original or using style-aware tolerances prevents over-processing."
+}

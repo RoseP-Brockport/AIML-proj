@@ -1,0 +1,43 @@
+{
+  "id": "editorial",
+  "display_name": "Editorial Typography & Print",
+  "description": "Sharp typographic legibility, refined shadow/highlight split toning, and disciplined editorial margin protection.",
+  "weights": {
+    "wQ": 0.34,
+    "wC": 0.26,
+    "wL": 0.16,
+    "wP": 0.24,
+    "wD": 0.18,
+    "wA": 0.22
+  },
+  "allowed_effects": [
+    "unsharpMask",
+    "despeckle",
+    "splitToning",
+    "gradientMap",
+    "filmGrain",
+    "dropShadow",
+    "colorGrading",
+    "risographOverprint",
+    "lightLeakFrost",
+    "scratchPaper"
+  ],
+  "max_effect_intensity": 1.05,
+  "max_operations": 3,
+  "allow_composition_move": true,
+  "max_position_shift_ratio": 0.07,
+  "max_scale_delta": 0.06,
+  "min_preservation": 0.74,
+  "tolerated_defects": [],
+  "color_constraints": {
+    "max_contrast_delta": 24,
+    "max_brightness_delta": 14,
+    "max_vibrance_delta": 20,
+    "color_balance_preset": {
+      "shadows": [3, 0, -4],
+      "midtones": [4, 2, -3],
+      "highlights": [4, 3, -1],
+      "preserveLuminosity": true
+    }
+  }
+}

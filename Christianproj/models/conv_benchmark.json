@@ -1,0 +1,93 @@
+{
+  "single_patch": {
+    "naive": {
+      "mean_ms": 2484.504,
+      "min_ms": 2484.504,
+      "peak_py_kb": 370.69,
+      "max_abs_diff_vs_naive": 0.0,
+      "patches_per_sec": 0.4,
+      "speedup_vs_naive": 1.0
+    },
+    "im2col": {
+      "mean_ms": 1.283,
+      "min_ms": 1.07,
+      "peak_py_kb": 1175.02,
+      "max_abs_diff_vs_naive": 7.230068334251882e-06,
+      "patches_per_sec": 779.42,
+      "speedup_vs_naive": 1936.48
+    },
+    "c": {
+      "mean_ms": 2.846,
+      "min_ms": 2.577,
+      "peak_py_kb": 373.15,
+      "max_abs_diff_vs_naive": 0.0,
+      "patches_per_sec": 351.37,
+      "speedup_vs_naive": 872.98
+    }
+  },
+  "batch_8": {
+    "naive": {
+      "mean_ms": 19190.581,
+      "min_ms": 19190.581,
+      "peak_py_kb": null,
+      "max_abs_diff_vs_naive": 0.0,
+      "patches_per_sec": 0.42,
+      "speedup_vs_naive": 1.0
+    },
+    "im2col": {
+      "mean_ms": 16.377,
+      "min_ms": 15.011,
+      "peak_py_kb": 11299.02,
+      "max_abs_diff_vs_naive": 3.80663244641255e-05,
+      "patches_per_sec": 488.49,
+      "speedup_vs_naive": 1171.8
+    },
+    "c": {
+      "mean_ms": 21.588,
+      "min_ms": 20.835,
+      "peak_py_kb": 2949.15,
+      "max_abs_diff_vs_naive": 0.0,
+      "patches_per_sec": 370.58,
+      "speedup_vs_naive": 888.95
+    }
+  },
+  "artwork_qa_8_patches": {
+    "naive": {
+      "mean_ms": 18977.859,
+      "min_ms": 18977.859,
+      "peak_py_kb": null,
+      "clean_score": 0.5893,
+      "speedup_vs_naive": 1.0
+    },
+    "im2col": {
+      "mean_ms": 26.397,
+      "min_ms": 25.738,
+      "peak_py_kb": 11828.15,
+      "clean_score": 0.5893,
+      "speedup_vs_naive": 718.94
+    },
+    "c": {
+      "mean_ms": 32.103,
+      "min_ms": 30.236,
+      "peak_py_kb": 5042.22,
+      "clean_score": 0.5893,
+      "speedup_vs_naive": 591.16
+    }
+  },
+  "batch_32_fast_backends": {
+    "im2col": {
+      "mean_ms": 63.73,
+      "min_ms": 61.342,
+      "peak_py_kb": 45193.02,
+      "max_abs_diff_vs_im2col": 0.0,
+      "patches_per_sec": 502.12
+    },
+    "c": {
+      "mean_ms": 84.518,
+      "min_ms": 82.352,
+      "peak_py_kb": 11781.15,
+      "max_abs_diff_vs_im2col": 2.204078953127464e-05,
+      "patches_per_sec": 378.62
+    }
+  }
+}

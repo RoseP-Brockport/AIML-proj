@@ -1,0 +1,44 @@
+{
+  "id": "genx_softclub",
+  "display_name": "Gen X Soft Club",
+  "description": "Cool silver-cyan softness, gentle atmospheric bloom, dreamy split toning, and delicate midtone grain.",
+  "weights": {
+    "wQ": 0.24,
+    "wC": 0.24,
+    "wL": 0.16,
+    "wP": 0.24,
+    "wD": 0.15,
+    "wA": 0.24
+  },
+  "allowed_effects": [
+    "despeckle",
+    "gradientMap",
+    "splitToning",
+    "bloomGlow",
+    "rimGlow",
+    "filmGrain",
+    "colorGrading",
+    "lightLeakFrost",
+    "neonHalation",
+    "chromeSheen",
+    "scratchPaper"
+  ],
+  "max_effect_intensity": 1.10,
+  "max_operations": 3,
+  "allow_composition_move": true,
+  "max_position_shift_ratio": 0.08,
+  "max_scale_delta": 0.08,
+  "min_preservation": 0.72,
+  "tolerated_defects": ["blur", "noise"],
+  "color_constraints": {
+    "max_contrast_delta": 18,
+    "max_brightness_delta": 14,
+    "max_vibrance_delta": 20,
+    "color_balance_preset": {
+      "shadows": [-6, 4, 14],
+      "midtones": [-4, 4, 10],
+      "highlights": [2, 6, 8],
+      "preserveLuminosity": true
+    }
+  }
+}

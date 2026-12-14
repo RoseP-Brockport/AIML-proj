@@ -1,0 +1,41 @@
+{
+  "id": "retro_digital",
+  "display_name": "Retro Digital / Pixel",
+  "description": "Protects intentional pixelated artwork edges while offering scanline/Bayer dither, chromatic shift, and gradient washes.",
+  "weights": {
+    "wQ": 0.22,
+    "wC": 0.24,
+    "wL": 0.14,
+    "wP": 0.26,
+    "wD": 0.16,
+    "wA": 0.25
+  },
+  "allowed_effects": [
+    "scanlineDither",
+    "gradientMap",
+    "chromaticAberration",
+    "colorGrading",
+    "halftone",
+    "glitchDisplace",
+    "risographOverprint",
+    "neonHalation"
+  ],
+  "max_effect_intensity": 1.10,
+  "max_operations": 3,
+  "allow_composition_move": false,
+  "max_position_shift_ratio": 0.0,
+  "max_scale_delta": 0.0,
+  "min_preservation": 0.70,
+  "tolerated_defects": ["pixelated"],
+  "color_constraints": {
+    "max_contrast_delta": 22,
+    "max_brightness_delta": 14,
+    "max_vibrance_delta": 24,
+    "color_balance_preset": {
+      "shadows": [-4, 6, 12],
+      "midtones": [0, 4, 8],
+      "highlights": [4, 2, 10],
+      "preserveLuminosity": true
+    }
+  }
+}

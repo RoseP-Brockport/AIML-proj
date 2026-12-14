@@ -1,0 +1,26 @@
+{
+  "id": "preserve_original",
+  "display_name": "Preserve Original",
+  "description": "Minimal modifications, conservative technical corrections, and strict content preservation.",
+  "weights": {
+    "wQ": 0.30,
+    "wC": 0.18,
+    "wL": 0.10,
+    "wP": 0.42,
+    "wD": 0.30
+  },
+  "allowed_effects": ["unsharpMask", "despeckle"],
+  "max_effect_intensity": 0.45,
+  "max_operations": 2,
+  "allow_composition_move": false,
+  "max_position_shift_ratio": 0.0,
+  "max_scale_delta": 0.0,
+  "min_preservation": 0.85,
+  "tolerated_defects": [],
+  "color_constraints": {
+    "max_contrast_delta": 12,
+    "max_brightness_delta": 10,
+    "max_vibrance_delta": 10,
+    "color_balance_preset": null
+  }
+}

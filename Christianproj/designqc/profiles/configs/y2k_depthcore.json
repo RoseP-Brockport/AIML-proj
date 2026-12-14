@@ -1,0 +1,45 @@
+{
+  "id": "y2k_depthcore",
+  "display_name": "Y2K / Depthcore",
+  "description": "Cool-toned grading, atmospheric bloom/glow, subtle chromatic aberration, and experimental composition.",
+  "weights": {
+    "wQ": 0.28,
+    "wC": 0.24,
+    "wL": 0.18,
+    "wP": 0.20,
+    "wD": 0.16
+  },
+  "allowed_effects": [
+    "unsharpMask",
+    "despeckle",
+    "colorGrading",
+    "bloomGlow",
+    "chromaticAberration",
+    "outerGlow",
+    "vignette",
+    "chromeSheen",
+    "neonHalation",
+    "glitchDisplace",
+    "lightLeakFrost",
+    "rimGlow",
+    "gradientMap"
+  ],
+  "max_effect_intensity": 1.15,
+  "max_operations": 3,
+  "allow_composition_move": true,
+  "max_position_shift_ratio": 0.10,
+  "max_scale_delta": 0.12,
+  "min_preservation": 0.65,
+  "tolerated_defects": [],
+  "color_constraints": {
+    "max_contrast_delta": 26,
+    "max_brightness_delta": 18,
+    "max_vibrance_delta": 30,
+    "color_balance_preset": {
+      "shadows": [-12, 2, 16],
+      "midtones": [-8, 0, 12],
+      "highlights": [0, 4, 8],
+      "preserveLuminosity": true
+    }
+  }
+}

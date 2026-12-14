@@ -1,0 +1,26 @@
+{
+  "checkpoint": "aesthetic_cnn_v1.npz",
+  "classes": [
+    "y2k_depthcore",
+    "frutiger_aero",
+    "genx_softclub",
+    "grunge_experimental",
+    "minimalist",
+    "editorial",
+    "retro_digital",
+    "clean_professional"
+  ],
+  "train_samples": 640,
+  "test_samples": 192,
+  "heldout_accuracy": 1.0,
+  "per_class_recall": {
+    "y2k_depthcore": 1.0,
+    "frutiger_aero": 1.0,
+    "genx_softclub": 1.0,
+    "grunge_experimental": 1.0,
+    "minimalist": 1.0,
+    "editorial": 1.0,
+    "retro_digital": 1.0,
+    "clean_professional": 1.0
+  }
+}

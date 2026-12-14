@@ -1,0 +1,3339 @@
+{
+  "classes": [
+    "clean",
+    "blur",
+    "pixelated",
+    "jpeg_artifacts",
+    "noise"
+  ],
+  "patch_size": 32,
+  "seed": 42,
+  "num_sources": 160,
+  "counts": {
+    "train": 2800,
+    "val": 600,
+    "test": 600
+  },
+  "sample_records": [
+    {
+      "source_id": 0,
+      "split": "train",
+      "label": 0,
+      "defect_name": "clean",
+      "severity": 0.0,
+      "params": {},
+      "region": [
+        117,
+        336,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 0,
+      "split": "train",
+      "label": 0,
+      "defect_name": "clean",
+      "severity": 0.0,
+      "params": {},
+      "region": [
+        173,
+        236,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 0,
+      "split": "train",
+      "label": 0,
+      "defect_name": "clean",
+      "severity": 0.0,
+      "params": {},
+      "region": [
+        154,
+        299,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 0,
+      "split": "train",
+      "label": 0,
+      "defect_name": "clean",
+      "severity": 0.0,
+      "params": {},
+      "region": [
+        326,
+        105,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 0,
+      "split": "train",
+      "label": 0,
+      "defect_name": "clean",
+      "severity": 0.0,
+      "params": {},
+      "region": [
+        291,
+        128,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 0,
+      "split": "train",
+      "label": 1,
+      "defect_name": "blur",
+      "severity": 0.6025381077535212,
+      "params": {
+        "radius": 2.205
+      },
+      "region": [
+        71,
+        111,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 0,
+      "split": "train",
+      "label": 1,
+      "defect_name": "blur",
+      "severity": 0.6025381077535212,
+      "params": {
+        "radius": 2.205
+      },
+      "region": [
+        224,
+        336,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 0,
+      "split": "train",
+      "label": 1,
+      "defect_name": "blur",
+      "severity": 0.6025381077535212,
+      "params": {
+        "radius": 2.205
+      },
+      "region": [
+        257,
+        99,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 0,
+      "split": "train",
+      "label": 1,
+      "defect_name": "blur",
+      "severity": 0.6025381077535212,
+      "params": {
+        "radius": 2.205
+      },
+      "region": [
+        78,
+        314,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 0,
+      "split": "train",
+      "label": 1,
+      "defect_name": "blur",
+      "severity": 0.6025381077535212,
+      "params": {
+        "radius": 2.205
+      },
+      "region": [
+        109,
+        130,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 0,
+      "split": "train",
+      "label": 2,
+      "defect_name": "pixelated",
+      "severity": 0.5,
+      "params": {
+        "downscale_factor": 3
+      },
+      "region": [
+        129,
+        63,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 0,
+      "split": "train",
+      "label": 2,
+      "defect_name": "pixelated",
+      "severity": 0.5,
+      "params": {
+        "downscale_factor": 3
+      },
+      "region": [
+        314,
+        293,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 0,
+      "split": "train",
+      "label": 2,
+      "defect_name": "pixelated",
+      "severity": 0.5,
+      "params": {
+        "downscale_factor": 3
+      },
+      "region": [
+        334,
+        330,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 0,
+      "split": "train",
+      "label": 2,
+      "defect_name": "pixelated",
+      "severity": 0.5,
+      "params": {
+        "downscale_factor": 3
+      },
+      "region": [
+        254,
+        211,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 0,
+      "split": "train",
+      "label": 2,
+      "defect_name": "pixelated",
+      "severity": 0.5,
+      "params": {
+        "downscale_factor": 3
+      },
+      "region": [
+        15,
+        308,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 0,
+      "split": "train",
+      "label": 3,
+      "defect_name": "jpeg_artifacts",
+      "severity": 0.2916666666666667,
+      "params": {
+        "jpeg_quality": 23
+      },
+      "region": [
+        46,
+        106,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 0,
+      "split": "train",
+      "label": 3,
+      "defect_name": "jpeg_artifacts",
+      "severity": 0.2916666666666667,
+      "params": {
+        "jpeg_quality": 23
+      },
+      "region": [
+        260,
+        329,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 0,
+      "split": "train",
+      "label": 3,
+      "defect_name": "jpeg_artifacts",
+      "severity": 0.2916666666666667,
+      "params": {
+        "jpeg_quality": 23
+      },
+      "region": [
+        291,
+        260,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 0,
+      "split": "train",
+      "label": 3,
+      "defect_name": "jpeg_artifacts",
+      "severity": 0.2916666666666667,
+      "params": {
+        "jpeg_quality": 23
+      },
+      "region": [
+        29,
+        252,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 0,
+      "split": "train",
+      "label": 3,
+      "defect_name": "jpeg_artifacts",
+      "severity": 0.2916666666666667,
+      "params": {
+        "jpeg_quality": 23
+      },
+      "region": [
+        296,
+        223,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 0,
+      "split": "train",
+      "label": 4,
+      "defect_name": "noise",
+      "severity": 0.712012205946544,
+      "params": {
+        "sigma": 27.94
+      },
+      "region": [
+        115,
+        31,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 0,
+      "split": "train",
+      "label": 4,
+      "defect_name": "noise",
+      "severity": 0.712012205946544,
+      "params": {
+        "sigma": 27.94
+      },
+      "region": [
+        322,
+        273,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 0,
+      "split": "train",
+      "label": 4,
+      "defect_name": "noise",
+      "severity": 0.712012205946544,
+      "params": {
+        "sigma": 27.94
+      },
+      "region": [
+        59,
+        6,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 0,
+      "split": "train",
+      "label": 4,
+      "defect_name": "noise",
+      "severity": 0.712012205946544,
+      "params": {
+        "sigma": 27.94
+      },
+      "region": [
+        256,
+        140,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 0,
+      "split": "train",
+      "label": 4,
+      "defect_name": "noise",
+      "severity": 0.712012205946544,
+      "params": {
+        "sigma": 27.94
+      },
+      "region": [
+        110,
+        158,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 1,
+      "split": "val",
+      "label": 0,
+      "defect_name": "clean",
+      "severity": 0.0,
+      "params": {},
+      "region": [
+        153,
+        205,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 1,
+      "split": "val",
+      "label": 0,
+      "defect_name": "clean",
+      "severity": 0.0,
+      "params": {},
+      "region": [
+        146,
+        24,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 1,
+      "split": "val",
+      "label": 0,
+      "defect_name": "clean",
+      "severity": 0.0,
+      "params": {},
+      "region": [
+        118,
+        119,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 1,
+      "split": "val",
+      "label": 0,
+      "defect_name": "clean",
+      "severity": 0.0,
+      "params": {},
+      "region": [
+        218,
+        129,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 1,
+      "split": "val",
+      "label": 0,
+      "defect_name": "clean",
+      "severity": 0.0,
+      "params": {},
+      "region": [
+        166,
+        157,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 1,
+      "split": "val",
+      "label": 1,
+      "defect_name": "blur",
+      "severity": 0.4799578504554112,
+      "params": {
+        "radius": 1.96
+      },
+      "region": [
+        130,
+        99,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 1,
+      "split": "val",
+      "label": 1,
+      "defect_name": "blur",
+      "severity": 0.4799578504554112,
+      "params": {
+        "radius": 1.96
+      },
+      "region": [
+        178,
+        26,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 1,
+      "split": "val",
+      "label": 1,
+      "defect_name": "blur",
+      "severity": 0.4799578504554112,
+      "params": {
+        "radius": 1.96
+      },
+      "region": [
+        189,
+        209,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 1,
+      "split": "val",
+      "label": 1,
+      "defect_name": "blur",
+      "severity": 0.4799578504554112,
+      "params": {
+        "radius": 1.96
+      },
+      "region": [
+        293,
+        289,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 1,
+      "split": "val",
+      "label": 1,
+      "defect_name": "blur",
+      "severity": 0.4799578504554112,
+      "params": {
+        "radius": 1.96
+      },
+      "region": [
+        177,
+        124,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 1,
+      "split": "val",
+      "label": 2,
+      "defect_name": "pixelated",
+      "severity": 0.5,
+      "params": {
+        "downscale_factor": 3
+      },
+      "region": [
+        101,
+        104,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 1,
+      "split": "val",
+      "label": 2,
+      "defect_name": "pixelated",
+      "severity": 0.5,
+      "params": {
+        "downscale_factor": 3
+      },
+      "region": [
+        209,
+        99,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 1,
+      "split": "val",
+      "label": 2,
+      "defect_name": "pixelated",
+      "severity": 0.5,
+      "params": {
+        "downscale_factor": 3
+      },
+      "region": [
+        215,
+        158,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 1,
+      "split": "val",
+      "label": 2,
+      "defect_name": "pixelated",
+      "severity": 0.5,
+      "params": {
+        "downscale_factor": 3
+      },
+      "region": [
+        98,
+        45,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 1,
+      "split": "val",
+      "label": 2,
+      "defect_name": "pixelated",
+      "severity": 0.5,
+      "params": {
+        "downscale_factor": 3
+      },
+      "region": [
+        221,
+        127,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 1,
+      "split": "val",
+      "label": 3,
+      "defect_name": "jpeg_artifacts",
+      "severity": 0.8333333333333334,
+      "params": {
+        "jpeg_quality": 10
+      },
+      "region": [
+        352,
+        341,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 1,
+      "split": "val",
+      "label": 3,
+      "defect_name": "jpeg_artifacts",
+      "severity": 0.8333333333333334,
+      "params": {
+        "jpeg_quality": 10
+      },
+      "region": [
+        129,
+        57,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 1,
+      "split": "val",
+      "label": 3,
+      "defect_name": "jpeg_artifacts",
+      "severity": 0.8333333333333334,
+      "params": {
+        "jpeg_quality": 10
+      },
+      "region": [
+        164,
+        15,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 1,
+      "split": "val",
+      "label": 3,
+      "defect_name": "jpeg_artifacts",
+      "severity": 0.8333333333333334,
+      "params": {
+        "jpeg_quality": 10
+      },
+      "region": [
+        197,
+        82,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 1,
+      "split": "val",
+      "label": 3,
+      "defect_name": "jpeg_artifacts",
+      "severity": 0.8333333333333334,
+      "params": {
+        "jpeg_quality": 10
+      },
+      "region": [
+        216,
+        82,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 1,
+      "split": "val",
+      "label": 4,
+      "defect_name": "noise",
+      "severity": 0.2555813109330886,
+      "params": {
+        "sigma": 15.16
+      },
+      "region": [
+        166,
+        81,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 1,
+      "split": "val",
+      "label": 4,
+      "defect_name": "noise",
+      "severity": 0.2555813109330886,
+      "params": {
+        "sigma": 15.16
+      },
+      "region": [
+        222,
+        143,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 1,
+      "split": "val",
+      "label": 4,
+      "defect_name": "noise",
+      "severity": 0.2555813109330886,
+      "params": {
+        "sigma": 15.16
+      },
+      "region": [
+        321,
+        260,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 1,
+      "split": "val",
+      "label": 4,
+      "defect_name": "noise",
+      "severity": 0.2555813109330886,
+      "params": {
+        "sigma": 15.16
+      },
+      "region": [
+        164,
+        165,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 1,
+      "split": "val",
+      "label": 4,
+      "defect_name": "noise",
+      "severity": 0.2555813109330886,
+      "params": {
+        "sigma": 15.16
+      },
+      "region": [
+        327,
+        268,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 2,
+      "split": "train",
+      "label": 0,
+      "defect_name": "clean",
+      "severity": 0.0,
+      "params": {},
+      "region": [
+        133,
+        279,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 2,
+      "split": "train",
+      "label": 0,
+      "defect_name": "clean",
+      "severity": 0.0,
+      "params": {},
+      "region": [
+        40,
+        14,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 2,
+      "split": "train",
+      "label": 0,
+      "defect_name": "clean",
+      "severity": 0.0,
+      "params": {},
+      "region": [
+        186,
+        329,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 2,
+      "split": "train",
+      "label": 0,
+      "defect_name": "clean",
+      "severity": 0.0,
+      "params": {},
+      "region": [
+        296,
+        281,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 2,
+      "split": "train",
+      "label": 0,
+      "defect_name": "clean",
+      "severity": 0.0,
+      "params": {},
+      "region": [
+        264,
+        187,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 2,
+      "split": "train",
+      "label": 1,
+      "defect_name": "blur",
+      "severity": 0.2632789087615083,
+      "params": {
+        "radius": 1.527
+      },
+      "region": [
+        33,
+        46,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 2,
+      "split": "train",
+      "label": 1,
+      "defect_name": "blur",
+      "severity": 0.2632789087615083,
+      "params": {
+        "radius": 1.527
+      },
+      "region": [
+        82,
+        271,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 2,
+      "split": "train",
+      "label": 1,
+      "defect_name": "blur",
+      "severity": 0.2632789087615083,
+      "params": {
+        "radius": 1.527
+      },
+      "region": [
+        95,
+        176,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 2,
+      "split": "train",
+      "label": 1,
+      "defect_name": "blur",
+      "severity": 0.2632789087615083,
+      "params": {
+        "radius": 1.527
+      },
+      "region": [
+        92,
+        282,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 2,
+      "split": "train",
+      "label": 1,
+      "defect_name": "blur",
+      "severity": 0.2632789087615083,
+      "params": {
+        "radius": 1.527
+      },
+      "region": [
+        101,
+        167,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 2,
+      "split": "train",
+      "label": 2,
+      "defect_name": "pixelated",
+      "severity": 1.0,
+      "params": {
+        "downscale_factor": 5
+      },
+      "region": [
+        131,
+        289,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 2,
+      "split": "train",
+      "label": 2,
+      "defect_name": "pixelated",
+      "severity": 1.0,
+      "params": {
+        "downscale_factor": 5
+      },
+      "region": [
+        221,
+        52,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 2,
+      "split": "train",
+      "label": 2,
+      "defect_name": "pixelated",
+      "severity": 1.0,
+      "params": {
+        "downscale_factor": 5
+      },
+      "region": [
+        263,
+        88,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 2,
+      "split": "train",
+      "label": 2,
+      "defect_name": "pixelated",
+      "severity": 1.0,
+      "params": {
+        "downscale_factor": 5
+      },
+      "region": [
+        123,
+        299,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 2,
+      "split": "train",
+      "label": 2,
+      "defect_name": "pixelated",
+      "severity": 1.0,
+      "params": {
+        "downscale_factor": 5
+      },
+      "region": [
+        63,
+        155,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 2,
+      "split": "train",
+      "label": 3,
+      "defect_name": "jpeg_artifacts",
+      "severity": 0.4166666666666667,
+      "params": {
+        "jpeg_quality": 20
+      },
+      "region": [
+        152,
+        75,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 2,
+      "split": "train",
+      "label": 3,
+      "defect_name": "jpeg_artifacts",
+      "severity": 0.4166666666666667,
+      "params": {
+        "jpeg_quality": 20
+      },
+      "region": [
+        137,
+        51,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 2,
+      "split": "train",
+      "label": 3,
+      "defect_name": "jpeg_artifacts",
+      "severity": 0.4166666666666667,
+      "params": {
+        "jpeg_quality": 20
+      },
+      "region": [
+        192,
+        351,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 2,
+      "split": "train",
+      "label": 3,
+      "defect_name": "jpeg_artifacts",
+      "severity": 0.4166666666666667,
+      "params": {
+        "jpeg_quality": 20
+      },
+      "region": [
+        97,
+        112,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 2,
+      "split": "train",
+      "label": 3,
+      "defect_name": "jpeg_artifacts",
+      "severity": 0.4166666666666667,
+      "params": {
+        "jpeg_quality": 20
+      },
+      "region": [
+        76,
+        281,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 2,
+      "split": "train",
+      "label": 4,
+      "defect_name": "noise",
+      "severity": 0.2,
+      "params": {
+        "sigma": 12.93
+      },
+      "region": [
+        129,
+        277,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 2,
+      "split": "train",
+      "label": 4,
+      "defect_name": "noise",
+      "severity": 0.2,
+      "params": {
+        "sigma": 12.93
+      },
+      "region": [
+        147,
+        284,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 2,
+      "split": "train",
+      "label": 4,
+      "defect_name": "noise",
+      "severity": 0.2,
+      "params": {
+        "sigma": 12.93
+      },
+      "region": [
+        339,
+        51,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 2,
+      "split": "train",
+      "label": 4,
+      "defect_name": "noise",
+      "severity": 0.2,
+      "params": {
+        "sigma": 12.93
+      },
+      "region": [
+        259,
+        106,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 2,
+      "split": "train",
+      "label": 4,
+      "defect_name": "noise",
+      "severity": 0.2,
+      "params": {
+        "sigma": 12.93
+      },
+      "region": [
+        277,
+        292,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 3,
+      "split": "train",
+      "label": 0,
+      "defect_name": "clean",
+      "severity": 0.0,
+      "params": {},
+      "region": [
+        292,
+        26,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 3,
+      "split": "train",
+      "label": 0,
+      "defect_name": "clean",
+      "severity": 0.0,
+      "params": {},
+      "region": [
+        151,
+        9,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 3,
+      "split": "train",
+      "label": 0,
+      "defect_name": "clean",
+      "severity": 0.0,
+      "params": {},
+      "region": [
+        191,
+        242,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 3,
+      "split": "train",
+      "label": 0,
+      "defect_name": "clean",
+      "severity": 0.0,
+      "params": {},
+      "region": [
+        114,
+        120,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 3,
+      "split": "train",
+      "label": 0,
+      "defect_name": "clean",
+      "severity": 0.0,
+      "params": {},
+      "region": [
+        341,
+        282,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 3,
+      "split": "train",
+      "label": 1,
+      "defect_name": "blur",
+      "severity": 0.5700261331200516,
+      "params": {
+        "radius": 2.14
+      },
+      "region": [
+        233,
+        12,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 3,
+      "split": "train",
+      "label": 1,
+      "defect_name": "blur",
+      "severity": 0.5700261331200516,
+      "params": {
+        "radius": 2.14
+      },
+      "region": [
+        320,
+        78,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 3,
+      "split": "train",
+      "label": 1,
+      "defect_name": "blur",
+      "severity": 0.5700261331200516,
+      "params": {
+        "radius": 2.14
+      },
+      "region": [
+        147,
+        197,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 3,
+      "split": "train",
+      "label": 1,
+      "defect_name": "blur",
+      "severity": 0.5700261331200516,
+      "params": {
+        "radius": 2.14
+      },
+      "region": [
+        299,
+        73,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 3,
+      "split": "train",
+      "label": 1,
+      "defect_name": "blur",
+      "severity": 0.5700261331200516,
+      "params": {
+        "radius": 2.14
+      },
+      "region": [
+        9,
+        235,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 3,
+      "split": "train",
+      "label": 2,
+      "defect_name": "pixelated",
+      "severity": 0.5,
+      "params": {
+        "downscale_factor": 3
+      },
+      "region": [
+        230,
+        13,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 3,
+      "split": "train",
+      "label": 2,
+      "defect_name": "pixelated",
+      "severity": 0.5,
+      "params": {
+        "downscale_factor": 3
+      },
+      "region": [
+        286,
+        4,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 3,
+      "split": "train",
+      "label": 2,
+      "defect_name": "pixelated",
+      "severity": 0.5,
+      "params": {
+        "downscale_factor": 3
+      },
+      "region": [
+        250,
+        238,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 3,
+      "split": "train",
+      "label": 2,
+      "defect_name": "pixelated",
+      "severity": 0.5,
+      "params": {
+        "downscale_factor": 3
+      },
+      "region": [
+        171,
+        99,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 3,
+      "split": "train",
+      "label": 2,
+      "defect_name": "pixelated",
+      "severity": 0.5,
+      "params": {
+        "downscale_factor": 3
+      },
+      "region": [
+        43,
+        335,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 3,
+      "split": "train",
+      "label": 3,
+      "defect_name": "jpeg_artifacts",
+      "severity": 0.5,
+      "params": {
+        "jpeg_quality": 18
+      },
+      "region": [
+        206,
+        11,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 3,
+      "split": "train",
+      "label": 3,
+      "defect_name": "jpeg_artifacts",
+      "severity": 0.5,
+      "params": {
+        "jpeg_quality": 18
+      },
+      "region": [
+        171,
+        151,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 3,
+      "split": "train",
+      "label": 3,
+      "defect_name": "jpeg_artifacts",
+      "severity": 0.5,
+      "params": {
+        "jpeg_quality": 18
+      },
+      "region": [
+        150,
+        284,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 3,
+      "split": "train",
+      "label": 3,
+      "defect_name": "jpeg_artifacts",
+      "severity": 0.5,
+      "params": {
+        "jpeg_quality": 18
+      },
+      "region": [
+        132,
+        290,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 3,
+      "split": "train",
+      "label": 3,
+      "defect_name": "jpeg_artifacts",
+      "severity": 0.5,
+      "params": {
+        "jpeg_quality": 18
+      },
+      "region": [
+        84,
+        149,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 3,
+      "split": "train",
+      "label": 4,
+      "defect_name": "noise",
+      "severity": 0.5358325553617104,
+      "params": {
+        "sigma": 23.0
+      },
+      "region": [
+        281,
+        7,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 3,
+      "split": "train",
+      "label": 4,
+      "defect_name": "noise",
+      "severity": 0.5358325553617104,
+      "params": {
+        "sigma": 23.0
+      },
+      "region": [
+        341,
+        257,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 3,
+      "split": "train",
+      "label": 4,
+      "defect_name": "noise",
+      "severity": 0.5358325553617104,
+      "params": {
+        "sigma": 23.0
+      },
+      "region": [
+        74,
+        19,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 3,
+      "split": "train",
+      "label": 4,
+      "defect_name": "noise",
+      "severity": 0.5358325553617104,
+      "params": {
+        "sigma": 23.0
+      },
+      "region": [
+        350,
+        120,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 3,
+      "split": "train",
+      "label": 4,
+      "defect_name": "noise",
+      "severity": 0.5358325553617104,
+      "params": {
+        "sigma": 23.0
+      },
+      "region": [
+        280,
+        200,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 4,
+      "split": "train",
+      "label": 0,
+      "defect_name": "clean",
+      "severity": 0.0,
+      "params": {},
+      "region": [
+        285,
+        251,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 4,
+      "split": "train",
+      "label": 0,
+      "defect_name": "clean",
+      "severity": 0.0,
+      "params": {},
+      "region": [
+        139,
+        314,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 4,
+      "split": "train",
+      "label": 0,
+      "defect_name": "clean",
+      "severity": 0.0,
+      "params": {},
+      "region": [
+        284,
+        14,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 4,
+      "split": "train",
+      "label": 0,
+      "defect_name": "clean",
+      "severity": 0.0,
+      "params": {},
+      "region": [
+        322,
+        251,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 4,
+      "split": "train",
+      "label": 0,
+      "defect_name": "clean",
+      "severity": 0.0,
+      "params": {},
+      "region": [
+        143,
+        217,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 4,
+      "split": "train",
+      "label": 1,
+      "defect_name": "blur",
+      "severity": 0.23161220590386544,
+      "params": {
+        "radius": 1.463
+      },
+      "region": [
+        278,
+        261,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 4,
+      "split": "train",
+      "label": 1,
+      "defect_name": "blur",
+      "severity": 0.23161220590386544,
+      "params": {
+        "radius": 1.463
+      },
+      "region": [
+        164,
+        291,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 4,
+      "split": "train",
+      "label": 1,
+      "defect_name": "blur",
+      "severity": 0.23161220590386544,
+      "params": {
+        "radius": 1.463
+      },
+      "region": [
+        127,
+        286,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 4,
+      "split": "train",
+      "label": 1,
+      "defect_name": "blur",
+      "severity": 0.23161220590386544,
+      "params": {
+        "radius": 1.463
+      },
+      "region": [
+        42,
+        298,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 4,
+      "split": "train",
+      "label": 1,
+      "defect_name": "blur",
+      "severity": 0.23161220590386544,
+      "params": {
+        "radius": 1.463
+      },
+      "region": [
+        188,
+        286,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 4,
+      "split": "train",
+      "label": 2,
+      "defect_name": "pixelated",
+      "severity": 1.0,
+      "params": {
+        "downscale_factor": 5
+      },
+      "region": [
+        259,
+        215,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 4,
+      "split": "train",
+      "label": 2,
+      "defect_name": "pixelated",
+      "severity": 1.0,
+      "params": {
+        "downscale_factor": 5
+      },
+      "region": [
+        182,
+        310,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 4,
+      "split": "train",
+      "label": 2,
+      "defect_name": "pixelated",
+      "severity": 1.0,
+      "params": {
+        "downscale_factor": 5
+      },
+      "region": [
+        245,
+        178,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 4,
+      "split": "train",
+      "label": 2,
+      "defect_name": "pixelated",
+      "severity": 1.0,
+      "params": {
+        "downscale_factor": 5
+      },
+      "region": [
+        141,
+        256,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 4,
+      "split": "train",
+      "label": 2,
+      "defect_name": "pixelated",
+      "severity": 1.0,
+      "params": {
+        "downscale_factor": 5
+      },
+      "region": [
+        174,
+        136,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 4,
+      "split": "train",
+      "label": 3,
+      "defect_name": "jpeg_artifacts",
+      "severity": 0.875,
+      "params": {
+        "jpeg_quality": 9
+      },
+      "region": [
+        209,
+        254,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 4,
+      "split": "train",
+      "label": 3,
+      "defect_name": "jpeg_artifacts",
+      "severity": 0.875,
+      "params": {
+        "jpeg_quality": 9
+      },
+      "region": [
+        259,
+        237,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 4,
+      "split": "train",
+      "label": 3,
+      "defect_name": "jpeg_artifacts",
+      "severity": 0.875,
+      "params": {
+        "jpeg_quality": 9
+      },
+      "region": [
+        305,
+        283,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 4,
+      "split": "train",
+      "label": 3,
+      "defect_name": "jpeg_artifacts",
+      "severity": 0.875,
+      "params": {
+        "jpeg_quality": 9
+      },
+      "region": [
+        128,
+        320,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 4,
+      "split": "train",
+      "label": 3,
+      "defect_name": "jpeg_artifacts",
+      "severity": 0.875,
+      "params": {
+        "jpeg_quality": 9
+      },
+      "region": [
+        263,
+        138,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 4,
+      "split": "train",
+      "label": 4,
+      "defect_name": "noise",
+      "severity": 0.5989020239342057,
+      "params": {
+        "sigma": 24.77
+      },
+      "region": [
+        305,
+        257,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 4,
+      "split": "train",
+      "label": 4,
+      "defect_name": "noise",
+      "severity": 0.5989020239342057,
+      "params": {
+        "sigma": 24.77
+      },
+      "region": [
+        171,
+        61,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 4,
+      "split": "train",
+      "label": 4,
+      "defect_name": "noise",
+      "severity": 0.5989020239342057,
+      "params": {
+        "sigma": 24.77
+      },
+      "region": [
+        168,
+        107,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 4,
+      "split": "train",
+      "label": 4,
+      "defect_name": "noise",
+      "severity": 0.5989020239342057,
+      "params": {
+        "sigma": 24.77
+      },
+      "region": [
+        202,
+        129,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 4,
+      "split": "train",
+      "label": 4,
+      "defect_name": "noise",
+      "severity": 0.5989020239342057,
+      "params": {
+        "sigma": 24.77
+      },
+      "region": [
+        320,
+        285,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 5,
+      "split": "train",
+      "label": 0,
+      "defect_name": "clean",
+      "severity": 0.0,
+      "params": {},
+      "region": [
+        317,
+        105,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 5,
+      "split": "train",
+      "label": 0,
+      "defect_name": "clean",
+      "severity": 0.0,
+      "params": {},
+      "region": [
+        45,
+        220,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 5,
+      "split": "train",
+      "label": 0,
+      "defect_name": "clean",
+      "severity": 0.0,
+      "params": {},
+      "region": [
+        165,
+        300,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 5,
+      "split": "train",
+      "label": 0,
+      "defect_name": "clean",
+      "severity": 0.0,
+      "params": {},
+      "region": [
+        108,
+        289,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 5,
+      "split": "train",
+      "label": 0,
+      "defect_name": "clean",
+      "severity": 0.0,
+      "params": {},
+      "region": [
+        105,
+        297,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 5,
+      "split": "train",
+      "label": 1,
+      "defect_name": "blur",
+      "severity": 0.8556107457279587,
+      "params": {
+        "radius": 2.711
+      },
+      "region": [
+        246,
+        64,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 5,
+      "split": "train",
+      "label": 1,
+      "defect_name": "blur",
+      "severity": 0.8556107457279587,
+      "params": {
+        "radius": 2.711
+      },
+      "region": [
+        8,
+        220,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 5,
+      "split": "train",
+      "label": 1,
+      "defect_name": "blur",
+      "severity": 0.8556107457279587,
+      "params": {
+        "radius": 2.711
+      },
+      "region": [
+        248,
+        150,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 5,
+      "split": "train",
+      "label": 1,
+      "defect_name": "blur",
+      "severity": 0.8556107457279587,
+      "params": {
+        "radius": 2.711
+      },
+      "region": [
+        54,
+        197,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 5,
+      "split": "train",
+      "label": 1,
+      "defect_name": "blur",
+      "severity": 0.8556107457279587,
+      "params": {
+        "radius": 2.711
+      },
+      "region": [
+        32,
+        219,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 5,
+      "split": "train",
+      "label": 2,
+      "defect_name": "pixelated",
+      "severity": 0.5,
+      "params": {
+        "downscale_factor": 3
+      },
+      "region": [
+        336,
+        42,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 5,
+      "split": "train",
+      "label": 2,
+      "defect_name": "pixelated",
+      "severity": 0.5,
+      "params": {
+        "downscale_factor": 3
+      },
+      "region": [
+        263,
+        53,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 5,
+      "split": "train",
+      "label": 2,
+      "defect_name": "pixelated",
+      "severity": 0.5,
+      "params": {
+        "downscale_factor": 3
+      },
+      "region": [
+        275,
+        114,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 5,
+      "split": "train",
+      "label": 2,
+      "defect_name": "pixelated",
+      "severity": 0.5,
+      "params": {
+        "downscale_factor": 3
+      },
+      "region": [
+        316,
+        104,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 5,
+      "split": "train",
+      "label": 2,
+      "defect_name": "pixelated",
+      "severity": 0.5,
+      "params": {
+        "downscale_factor": 3
+      },
+      "region": [
+        351,
+        77,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 5,
+      "split": "train",
+      "label": 3,
+      "defect_name": "jpeg_artifacts",
+      "severity": 0.2916666666666667,
+      "params": {
+        "jpeg_quality": 23
+      },
+      "region": [
+        319,
+        136,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 5,
+      "split": "train",
+      "label": 3,
+      "defect_name": "jpeg_artifacts",
+      "severity": 0.2916666666666667,
+      "params": {
+        "jpeg_quality": 23
+      },
+      "region": [
+        267,
+        151,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 5,
+      "split": "train",
+      "label": 3,
+      "defect_name": "jpeg_artifacts",
+      "severity": 0.2916666666666667,
+      "params": {
+        "jpeg_quality": 23
+      },
+      "region": [
+        336,
+        93,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 5,
+      "split": "train",
+      "label": 3,
+      "defect_name": "jpeg_artifacts",
+      "severity": 0.2916666666666667,
+      "params": {
+        "jpeg_quality": 23
+      },
+      "region": [
+        64,
+        238,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 5,
+      "split": "train",
+      "label": 3,
+      "defect_name": "jpeg_artifacts",
+      "severity": 0.2916666666666667,
+      "params": {
+        "jpeg_quality": 23
+      },
+      "region": [
+        77,
+        307,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 5,
+      "split": "train",
+      "label": 4,
+      "defect_name": "noise",
+      "severity": 0.6466416359489247,
+      "params": {
+        "sigma": 26.11
+      },
+      "region": [
+        328,
+        115,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 5,
+      "split": "train",
+      "label": 4,
+      "defect_name": "noise",
+      "severity": 0.6466416359489247,
+      "params": {
+        "sigma": 26.11
+      },
+      "region": [
+        267,
+        137,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 5,
+      "split": "train",
+      "label": 4,
+      "defect_name": "noise",
+      "severity": 0.6466416359489247,
+      "params": {
+        "sigma": 26.11
+      },
+      "region": [
+        338,
+        154,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 5,
+      "split": "train",
+      "label": 4,
+      "defect_name": "noise",
+      "severity": 0.6466416359489247,
+      "params": {
+        "sigma": 26.11
+      },
+      "region": [
+        117,
+        263,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 5,
+      "split": "train",
+      "label": 4,
+      "defect_name": "noise",
+      "severity": 0.6466416359489247,
+      "params": {
+        "sigma": 26.11
+      },
+      "region": [
+        86,
+        222,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 6,
+      "split": "test",
+      "label": 0,
+      "defect_name": "clean",
+      "severity": 0.0,
+      "params": {},
+      "region": [
+        209,
+        213,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 6,
+      "split": "test",
+      "label": 0,
+      "defect_name": "clean",
+      "severity": 0.0,
+      "params": {},
+      "region": [
+        307,
+        140,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 6,
+      "split": "test",
+      "label": 0,
+      "defect_name": "clean",
+      "severity": 0.0,
+      "params": {},
+      "region": [
+        315,
+        194,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 6,
+      "split": "test",
+      "label": 0,
+      "defect_name": "clean",
+      "severity": 0.0,
+      "params": {},
+      "region": [
+        163,
+        330,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 6,
+      "split": "test",
+      "label": 0,
+      "defect_name": "clean",
+      "severity": 0.0,
+      "params": {},
+      "region": [
+        253,
+        284,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 6,
+      "split": "test",
+      "label": 1,
+      "defect_name": "blur",
+      "severity": 0.5161760982873496,
+      "params": {
+        "radius": 2.032
+      },
+      "region": [
+        108,
+        175,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 6,
+      "split": "test",
+      "label": 1,
+      "defect_name": "blur",
+      "severity": 0.5161760982873496,
+      "params": {
+        "radius": 2.032
+      },
+      "region": [
+        344,
+        241,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 6,
+      "split": "test",
+      "label": 1,
+      "defect_name": "blur",
+      "severity": 0.5161760982873496,
+      "params": {
+        "radius": 2.032
+      },
+      "region": [
+        3,
+        184,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 6,
+      "split": "test",
+      "label": 1,
+      "defect_name": "blur",
+      "severity": 0.5161760982873496,
+      "params": {
+        "radius": 2.032
+      },
+      "region": [
+        290,
+        191,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 6,
+      "split": "test",
+      "label": 1,
+      "defect_name": "blur",
+      "severity": 0.5161760982873496,
+      "params": {
+        "radius": 2.032
+      },
+      "region": [
+        253,
+        233,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 6,
+      "split": "test",
+      "label": 2,
+      "defect_name": "pixelated",
+      "severity": 0.75,
+      "params": {
+        "downscale_factor": 4
+      },
+      "region": [
+        181,
+        228,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 6,
+      "split": "test",
+      "label": 2,
+      "defect_name": "pixelated",
+      "severity": 0.75,
+      "params": {
+        "downscale_factor": 4
+      },
+      "region": [
+        272,
+        178,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 6,
+      "split": "test",
+      "label": 2,
+      "defect_name": "pixelated",
+      "severity": 0.75,
+      "params": {
+        "downscale_factor": 4
+      },
+      "region": [
+        68,
+        5,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 6,
+      "split": "test",
+      "label": 2,
+      "defect_name": "pixelated",
+      "severity": 0.75,
+      "params": {
+        "downscale_factor": 4
+      },
+      "region": [
+        13,
+        165,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 6,
+      "split": "test",
+      "label": 2,
+      "defect_name": "pixelated",
+      "severity": 0.75,
+      "params": {
+        "downscale_factor": 4
+      },
+      "region": [
+        50,
+        119,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 6,
+      "split": "test",
+      "label": 3,
+      "defect_name": "jpeg_artifacts",
+      "severity": 0.875,
+      "params": {
+        "jpeg_quality": 9
+      },
+      "region": [
+        112,
+        119,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 6,
+      "split": "test",
+      "label": 3,
+      "defect_name": "jpeg_artifacts",
+      "severity": 0.875,
+      "params": {
+        "jpeg_quality": 9
+      },
+      "region": [
+        74,
+        270,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 6,
+      "split": "test",
+      "label": 3,
+      "defect_name": "jpeg_artifacts",
+      "severity": 0.875,
+      "params": {
+        "jpeg_quality": 9
+      },
+      "region": [
+        106,
+        69,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 6,
+      "split": "test",
+      "label": 3,
+      "defect_name": "jpeg_artifacts",
+      "severity": 0.875,
+      "params": {
+        "jpeg_quality": 9
+      },
+      "region": [
+        130,
+        160,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 6,
+      "split": "test",
+      "label": 3,
+      "defect_name": "jpeg_artifacts",
+      "severity": 0.875,
+      "params": {
+        "jpeg_quality": 9
+      },
+      "region": [
+        255,
+        148,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 6,
+      "split": "test",
+      "label": 4,
+      "defect_name": "noise",
+      "severity": 0.3652422989919997,
+      "params": {
+        "sigma": 18.23
+      },
+      "region": [
+        255,
+        174,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 6,
+      "split": "test",
+      "label": 4,
+      "defect_name": "noise",
+      "severity": 0.3652422989919997,
+      "params": {
+        "sigma": 18.23
+      },
+      "region": [
+        142,
+        232,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 6,
+      "split": "test",
+      "label": 4,
+      "defect_name": "noise",
+      "severity": 0.3652422989919997,
+      "params": {
+        "sigma": 18.23
+      },
+      "region": [
+        229,
+        42,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 6,
+      "split": "test",
+      "label": 4,
+      "defect_name": "noise",
+      "severity": 0.3652422989919997,
+      "params": {
+        "sigma": 18.23
+      },
+      "region": [
+        151,
+        12,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 6,
+      "split": "test",
+      "label": 4,
+      "defect_name": "noise",
+      "severity": 0.3652422989919997,
+      "params": {
+        "sigma": 18.23
+      },
+      "region": [
+        251,
+        323,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 7,
+      "split": "train",
+      "label": 0,
+      "defect_name": "clean",
+      "severity": 0.0,
+      "params": {},
+      "region": [
+        25,
+        143,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 7,
+      "split": "train",
+      "label": 0,
+      "defect_name": "clean",
+      "severity": 0.0,
+      "params": {},
+      "region": [
+        136,
+        176,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 7,
+      "split": "train",
+      "label": 0,
+      "defect_name": "clean",
+      "severity": 0.0,
+      "params": {},
+      "region": [
+        145,
+        171,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 7,
+      "split": "train",
+      "label": 0,
+      "defect_name": "clean",
+      "severity": 0.0,
+      "params": {},
+      "region": [
+        127,
+        265,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 7,
+      "split": "train",
+      "label": 0,
+      "defect_name": "clean",
+      "severity": 0.0,
+      "params": {},
+      "region": [
+        18,
+        82,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 7,
+      "split": "train",
+      "label": 1,
+      "defect_name": "blur",
+      "severity": 0.7971853346631237,
+      "params": {
+        "radius": 2.594
+      },
+      "region": [
+        133,
+        241,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 7,
+      "split": "train",
+      "label": 1,
+      "defect_name": "blur",
+      "severity": 0.7971853346631237,
+      "params": {
+        "radius": 2.594
+      },
+      "region": [
+        236,
+        299,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 7,
+      "split": "train",
+      "label": 1,
+      "defect_name": "blur",
+      "severity": 0.7971853346631237,
+      "params": {
+        "radius": 2.594
+      },
+      "region": [
+        303,
+        290,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 7,
+      "split": "train",
+      "label": 1,
+      "defect_name": "blur",
+      "severity": 0.7971853346631237,
+      "params": {
+        "radius": 2.594
+      },
+      "region": [
+        145,
+        195,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 7,
+      "split": "train",
+      "label": 1,
+      "defect_name": "blur",
+      "severity": 0.7971853346631237,
+      "params": {
+        "radius": 2.594
+      },
+      "region": [
+        326,
+        64,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 7,
+      "split": "train",
+      "label": 2,
+      "defect_name": "pixelated",
+      "severity": 0.75,
+      "params": {
+        "downscale_factor": 4
+      },
+      "region": [
+        37,
+        64,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 7,
+      "split": "train",
+      "label": 2,
+      "defect_name": "pixelated",
+      "severity": 0.75,
+      "params": {
+        "downscale_factor": 4
+      },
+      "region": [
+        61,
+        177,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 7,
+      "split": "train",
+      "label": 2,
+      "defect_name": "pixelated",
+      "severity": 0.75,
+      "params": {
+        "downscale_factor": 4
+      },
+      "region": [
+        114,
+        293,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 7,
+      "split": "train",
+      "label": 2,
+      "defect_name": "pixelated",
+      "severity": 0.75,
+      "params": {
+        "downscale_factor": 4
+      },
+      "region": [
+        31,
+        64,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 7,
+      "split": "train",
+      "label": 2,
+      "defect_name": "pixelated",
+      "severity": 0.75,
+      "params": {
+        "downscale_factor": 4
+      },
+      "region": [
+        47,
+        226,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 7,
+      "split": "train",
+      "label": 3,
+      "defect_name": "jpeg_artifacts",
+      "severity": 0.8333333333333334,
+      "params": {
+        "jpeg_quality": 10
+      },
+      "region": [
+        53,
+        150,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 7,
+      "split": "train",
+      "label": 3,
+      "defect_name": "jpeg_artifacts",
+      "severity": 0.8333333333333334,
+      "params": {
+        "jpeg_quality": 10
+      },
+      "region": [
+        40,
+        143,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 7,
+      "split": "train",
+      "label": 3,
+      "defect_name": "jpeg_artifacts",
+      "severity": 0.8333333333333334,
+      "params": {
+        "jpeg_quality": 10
+      },
+      "region": [
+        11,
+        112,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 7,
+      "split": "train",
+      "label": 3,
+      "defect_name": "jpeg_artifacts",
+      "severity": 0.8333333333333334,
+      "params": {
+        "jpeg_quality": 10
+      },
+      "region": [
+        172,
+        277,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 7,
+      "split": "train",
+      "label": 3,
+      "defect_name": "jpeg_artifacts",
+      "severity": 0.8333333333333334,
+      "params": {
+        "jpeg_quality": 10
+      },
+      "region": [
+        108,
+        45,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 7,
+      "split": "train",
+      "label": 4,
+      "defect_name": "noise",
+      "severity": 0.6684107037950869,
+      "params": {
+        "sigma": 26.72
+      },
+      "region": [
+        34,
+        62,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 7,
+      "split": "train",
+      "label": 4,
+      "defect_name": "noise",
+      "severity": 0.6684107037950869,
+      "params": {
+        "sigma": 26.72
+      },
+      "region": [
+        39,
+        124,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 7,
+      "split": "train",
+      "label": 4,
+      "defect_name": "noise",
+      "severity": 0.6684107037950869,
+      "params": {
+        "sigma": 26.72
+      },
+      "region": [
+        198,
+        175,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 7,
+      "split": "train",
+      "label": 4,
+      "defect_name": "noise",
+      "severity": 0.6684107037950869,
+      "params": {
+        "sigma": 26.72
+      },
+      "region": [
+        155,
+        154,
+        32,
+        32
+      ],
+      "seed": 42
+    },
+    {
+      "source_id": 7,
+      "split": "train",
+      "label": 4,
+      "defect_name": "noise",
+      "severity": 0.6684107037950869,
+      "params": {
+        "sigma": 26.72
+      },
+      "region": [
+        157,
+        250,
+        32,
+        32
+      ],
+      "seed": 42
+    }
+  ]
+}

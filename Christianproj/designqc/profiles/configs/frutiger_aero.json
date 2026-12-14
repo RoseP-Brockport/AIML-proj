@@ -1,0 +1,43 @@
+{
+  "id": "frutiger_aero",
+  "display_name": "Frutiger Aero / Glass",
+  "description": "Crisp sky-aqua clarity, luminous contour rim glow, glossy highlight bloom, and vibrant fresh color depth.",
+  "weights": {
+    "wQ": 0.28,
+    "wC": 0.26,
+    "wL": 0.15,
+    "wP": 0.20,
+    "wD": 0.16,
+    "wA": 0.24
+  },
+  "allowed_effects": [
+    "unsharpMask",
+    "despeckle",
+    "bloomGlow",
+    "rimGlow",
+    "outerGlow",
+    "splitToning",
+    "colorGrading",
+    "chromeSheen",
+    "neonHalation",
+    "lightLeakFrost"
+  ],
+  "max_effect_intensity": 1.15,
+  "max_operations": 3,
+  "allow_composition_move": true,
+  "max_position_shift_ratio": 0.08,
+  "max_scale_delta": 0.08,
+  "min_preservation": 0.68,
+  "tolerated_defects": [],
+  "color_constraints": {
+    "max_contrast_delta": 24,
+    "max_brightness_delta": 18,
+    "max_vibrance_delta": 32,
+    "color_balance_preset": {
+      "shadows": [-10, 6, 14],
+      "midtones": [-6, 8, 12],
+      "highlights": [0, 8, 10],
+      "preserveLuminosity": true
+    }
+  }
+}

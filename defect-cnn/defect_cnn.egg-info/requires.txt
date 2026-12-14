@@ -1,0 +1,11 @@
+numpy>=1.26
+
+[dev]
+pillow>=10.0
+opencv-python>=4.8
+pytest>=8.0
+scipy>=1.11
+
+[qa]
+pillow>=10.0
+opencv-python>=4.8

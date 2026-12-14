@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "defect-cnn"
+version = "0.2.0"
+description = "Standalone custom NumPy/C CNN engine and graphic-design defect classifier"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26",
+]
+
+[project.optional-dependencies]
+qa = ["pillow>=10.0", "opencv-python>=4.8"]
+dev = [
+    "pillow>=10.0",
+    "opencv-python>=4.8",
+    "pytest>=8.0",
+    "scipy>=1.11",
+]
+
+[tool.setuptools.packages.find]
+include = ["engine*", "defect_cnn*"]

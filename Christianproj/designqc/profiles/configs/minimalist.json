@@ -1,0 +1,33 @@
+{
+  "id": "minimalist",
+  "display_name": "Minimalist Poster",
+  "description": "Protects negative space and uniform light/clean canvases while gently refining crispness and balanced hierarchy.",
+  "weights": {
+    "wQ": 0.30,
+    "wC": 0.22,
+    "wL": 0.20,
+    "wP": 0.28,
+    "wD": 0.22,
+    "wA": 0.22
+  },
+  "allowed_effects": [
+    "unsharpMask",
+    "despeckle",
+    "splitToning",
+    "filmGrain",
+    "dropShadow",
+    "risographOverprint"
+  ],
+  "max_effect_intensity": 0.80,
+  "max_operations": 2,
+  "allow_composition_move": true,
+  "max_position_shift_ratio": 0.06,
+  "max_scale_delta": 0.05,
+  "min_preservation": 0.82,
+  "tolerated_defects": [],
+  "color_constraints": {
+    "max_contrast_delta": 16,
+    "max_brightness_delta": 10,
+    "max_vibrance_delta": 14
+  }
+}

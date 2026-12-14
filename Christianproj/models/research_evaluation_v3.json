@@ -1,0 +1,662 @@
+{
+  "benchmark": "DesignQC V3 10-Artwork Art Direction Evaluation",
+  "hardware": "Ryzen 7 5700X / CPU custom CSC434 CNN (im2col)",
+  "num_artworks": 10,
+  "creative_redesign_avg_l1": 0.0753,
+  "creative_redesign_avg_V": 0.6996,
+  "creative_redesign_avg_Pc": 0.9267,
+  "technical_repair_avg_l1": 0.0196,
+  "cnn_changed_decisions": 3,
+  "artworks": [
+    {
+      "id": "01_y2k_aether",
+      "style": "y2k_depthcore",
+      "modes": {
+        "technical_repair": {
+          "kept_original": false,
+          "candidate": "tech_cleanup",
+          "strategy": "cleanup_restore",
+          "l1_drift": 0.0108,
+          "V": 0.3157,
+          "P_content": 0.9909,
+          "Q": 0.8882,
+          "cnn_clean_before": 0.3909,
+          "cnn_clean_after": 0.6695,
+          "score": 0.9347,
+          "latency_s": 1.292
+        },
+        "professional_polish": {
+          "kept_original": false,
+          "candidate": "polish_depth_frame",
+          "strategy": "polish_depth",
+          "l1_drift": 0.034,
+          "V": 0.4631,
+          "P_content": 0.9891,
+          "Q": 0.7702,
+          "cnn_clean_before": 0.3909,
+          "cnn_clean_after": 0.5124,
+          "score": 0.9543,
+          "latency_s": 2.298
+        },
+        "creative_redesign": {
+          "kept_original": false,
+          "candidate": "redesign_experimental_digital",
+          "strategy": "experimental_digital",
+          "l1_drift": 0.0551,
+          "V": 0.56,
+          "P_content": 0.9397,
+          "Q": 0.7584,
+          "cnn_clean_before": 0.3909,
+          "cnn_clean_after": 0.6207,
+          "score": 1.0288,
+          "latency_s": 4.446
+        },
+        "experimental_art_direction": {
+          "kept_original": false,
+          "candidate": "exp_material_lighting",
+          "strategy": "material_lighting",
+          "l1_drift": 0.0924,
+          "V": 0.6139,
+          "P_content": 0.9052,
+          "Q": 0.6946,
+          "cnn_clean_before": 0.3909,
+          "cnn_clean_after": 0.4473,
+          "score": 1.0159,
+          "latency_s": 4.952
+        }
+      },
+      "cnn_ablation": {
+        "with_cnn_cand": "redesign_experimental_digital",
+        "no_cnn_cand": "redesign_material_lighting",
+        "changed_decision": true,
+        "with_cnn_clean_after": 0.6207,
+        "no_cnn_clean_after": 0.5025
+      }
+    },
+    {
+      "id": "02_depthcore_abstract",
+      "style": "y2k_depthcore",
+      "modes": {
+        "technical_repair": {
+          "kept_original": false,
+          "candidate": "cons_tone",
+          "strategy": "tonal_clarity",
+          "l1_drift": 0.0088,
+          "V": 0.7891,
+          "P_content": 1.0,
+          "Q": 0.9355,
+          "cnn_clean_before": 0.5694,
+          "cnn_clean_after": 0.6357,
+          "score": 1.0964,
+          "latency_s": 0.458
+        },
+        "professional_polish": {
+          "kept_original": false,
+          "candidate": "expr_grad_map",
+          "strategy": "gradient_map",
+          "l1_drift": 0.0518,
+          "V": 0.7617,
+          "P_content": 0.9989,
+          "Q": 0.9346,
+          "cnn_clean_before": 0.5694,
+          "cnn_clean_after": 0.6538,
+          "score": 1.0936,
+          "latency_s": 1.871
+        },
+        "creative_redesign": {
+          "kept_original": false,
+          "candidate": "redesign_atmospheric_depth",
+          "strategy": "atmospheric_depth",
+          "l1_drift": 0.1778,
+          "V": 0.6337,
+          "P_content": 0.9131,
+          "Q": 0.7611,
+          "cnn_clean_before": 0.5694,
+          "cnn_clean_after": 0.3334,
+          "score": 1.0606,
+          "latency_s": 4.038
+        },
+        "experimental_art_direction": {
+          "kept_original": false,
+          "candidate": "exp_atmospheric_depth",
+          "strategy": "atmospheric_depth",
+          "l1_drift": 0.1995,
+          "V": 0.6346,
+          "P_content": 0.868,
+          "Q": 0.6682,
+          "cnn_clean_before": 0.5694,
+          "cnn_clean_after": 0.2868,
+          "score": 1.0173,
+          "latency_s": 3.854
+        }
+      },
+      "cnn_ablation": {
+        "with_cnn_cand": "redesign_atmospheric_depth",
+        "no_cnn_cand": "redesign_experimental_digital",
+        "changed_decision": true,
+        "with_cnn_clean_after": 0.3334,
+        "no_cnn_clean_after": 0.2999
+      }
+    },
+    {
+      "id": "03_genx_softclub",
+      "style": "genx_softclub",
+      "modes": {
+        "technical_repair": {
+          "kept_original": false,
+          "candidate": "bal_tone_vib",
+          "strategy": "balanced_color_tone",
+          "l1_drift": 0.0294,
+          "V": 0.4831,
+          "P_content": 0.9958,
+          "Q": 0.9225,
+          "cnn_clean_before": 0.0647,
+          "cnn_clean_after": 0.0753,
+          "score": 1.0586,
+          "latency_s": 0.917
+        },
+        "professional_polish": {
+          "kept_original": false,
+          "candidate": "expr_y2k_bloom",
+          "strategy": "bloom_mood",
+          "l1_drift": 0.0493,
+          "V": 0.5304,
+          "P_content": 0.9901,
+          "Q": 0.9181,
+          "cnn_clean_before": 0.0647,
+          "cnn_clean_after": 0.0682,
+          "score": 1.067,
+          "latency_s": 2.802
+        },
+        "creative_redesign": {
+          "kept_original": false,
+          "candidate": "redesign_atmospheric_depth",
+          "strategy": "atmospheric_depth",
+          "l1_drift": 0.0761,
+          "V": 0.7024,
+          "P_content": 0.9277,
+          "Q": 0.8873,
+          "cnn_clean_before": 0.0647,
+          "cnn_clean_after": 0.0986,
+          "score": 1.096,
+          "latency_s": 3.963
+        },
+        "experimental_art_direction": {
+          "kept_original": false,
+          "candidate": "exp_atmospheric_depth",
+          "strategy": "atmospheric_depth",
+          "l1_drift": 0.0853,
+          "V": 0.7154,
+          "P_content": 0.9041,
+          "Q": 0.8697,
+          "cnn_clean_before": 0.0647,
+          "cnn_clean_after": 0.0845,
+          "score": 1.0755,
+          "latency_s": 4.533
+        }
+      },
+      "cnn_ablation": {
+        "with_cnn_cand": "redesign_atmospheric_depth",
+        "no_cnn_cand": "redesign_atmospheric_depth",
+        "changed_decision": false,
+        "with_cnn_clean_after": 0.0986,
+        "no_cnn_clean_after": 0.0986
+      }
+    },
+    {
+      "id": "04_grunge_album",
+      "style": "grunge_experimental",
+      "modes": {
+        "technical_repair": {
+          "kept_original": false,
+          "candidate": "bal_tone_vib",
+          "strategy": "balanced_color_tone",
+          "l1_drift": 0.0303,
+          "V": 0.5706,
+          "P_content": 0.9986,
+          "Q": 0.933,
+          "cnn_clean_before": 0.0877,
+          "cnn_clean_after": 0.0991,
+          "score": 0.9996,
+          "latency_s": 1.117
+        },
+        "professional_polish": {
+          "kept_original": false,
+          "candidate": "expr_grade",
+          "strategy": "atmosphere_grade",
+          "l1_drift": 0.0499,
+          "V": 0.5863,
+          "P_content": 0.9989,
+          "Q": 0.9314,
+          "cnn_clean_before": 0.0877,
+          "cnn_clean_after": 0.0858,
+          "score": 1.0179,
+          "latency_s": 3.076
+        },
+        "creative_redesign": {
+          "kept_original": false,
+          "candidate": "redesign_retro_digital",
+          "strategy": "retro_digital",
+          "l1_drift": 0.0667,
+          "V": 0.5775,
+          "P_content": 0.9865,
+          "Q": 0.9368,
+          "cnn_clean_before": 0.0877,
+          "cnn_clean_after": 0.0964,
+          "score": 1.0204,
+          "latency_s": 3.966
+        },
+        "experimental_art_direction": {
+          "kept_original": false,
+          "candidate": "exp_material_lighting",
+          "strategy": "material_lighting",
+          "l1_drift": 0.1237,
+          "V": 0.5935,
+          "P_content": 0.9432,
+          "Q": 0.9196,
+          "cnn_clean_before": 0.0877,
+          "cnn_clean_after": 0.0716,
+          "score": 1.0023,
+          "latency_s": 4.921
+        }
+      },
+      "cnn_ablation": {
+        "with_cnn_cand": "redesign_retro_digital",
+        "no_cnn_cand": "redesign_retro_digital",
+        "changed_decision": false,
+        "with_cnn_clean_after": 0.0964,
+        "no_cnn_clean_after": 0.0964
+      }
+    },
+    {
+      "id": "05_minimalist_poster",
+      "style": "minimalist",
+      "modes": {
+        "technical_repair": {
+          "kept_original": false,
+          "candidate": "cons_tone",
+          "strategy": "tonal_clarity",
+          "l1_drift": 0.0125,
+          "V": 0.8575,
+          "P_content": 0.9999,
+          "Q": 0.4958,
+          "cnn_clean_before": 0.2225,
+          "cnn_clean_after": 0.221,
+          "score": 1.0061,
+          "latency_s": 0.823
+        },
+        "professional_polish": {
+          "kept_original": false,
+          "candidate": "cons_tone",
+          "strategy": "tonal_clarity",
+          "l1_drift": 0.0125,
+          "V": 0.8575,
+          "P_content": 0.9999,
+          "Q": 0.4958,
+          "cnn_clean_before": 0.2225,
+          "cnn_clean_after": 0.221,
+          "score": 1.0894,
+          "latency_s": 1.55
+        },
+        "creative_redesign": {
+          "kept_original": false,
+          "candidate": "redesign_editorial_redesign",
+          "strategy": "editorial_redesign",
+          "l1_drift": 0.0366,
+          "V": 0.7392,
+          "P_content": 0.9921,
+          "Q": 0.5091,
+          "cnn_clean_before": 0.2225,
+          "cnn_clean_after": 0.2426,
+          "score": 1.0387,
+          "latency_s": 2.67
+        },
+        "experimental_art_direction": {
+          "kept_original": false,
+          "candidate": "exp_experimental_digital",
+          "strategy": "experimental_digital",
+          "l1_drift": 0.3073,
+          "V": 0.607,
+          "P_content": 0.9084,
+          "Q": 0.5286,
+          "cnn_clean_before": 0.2225,
+          "cnn_clean_after": 0.2947,
+          "score": 1.006,
+          "latency_s": 4.007
+        }
+      },
+      "cnn_ablation": {
+        "with_cnn_cand": "redesign_editorial_redesign",
+        "no_cnn_cand": "redesign_editorial_redesign",
+        "changed_decision": false,
+        "with_cnn_clean_after": 0.2426,
+        "no_cnn_clean_after": 0.2426
+      }
+    },
+    {
+      "id": "06_typography_heavy",
+      "style": "editorial",
+      "modes": {
+        "technical_repair": {
+          "kept_original": false,
+          "candidate": "cons_tone",
+          "strategy": "tonal_clarity",
+          "l1_drift": 0.0118,
+          "V": 0.795,
+          "P_content": 0.9989,
+          "Q": 0.6681,
+          "cnn_clean_before": 0.3445,
+          "cnn_clean_after": 0.3321,
+          "score": 1.0821,
+          "latency_s": 0.55
+        },
+        "professional_polish": {
+          "kept_original": false,
+          "candidate": "cons_tone",
+          "strategy": "tonal_clarity",
+          "l1_drift": 0.0118,
+          "V": 0.795,
+          "P_content": 0.9989,
+          "Q": 0.6681,
+          "cnn_clean_before": 0.3445,
+          "cnn_clean_after": 0.3321,
+          "score": 1.1178,
+          "latency_s": 1.754
+        },
+        "creative_redesign": {
+          "kept_original": false,
+          "candidate": "redesign_editorial_redesign",
+          "strategy": "editorial_redesign",
+          "l1_drift": 0.0893,
+          "V": 0.7403,
+          "P_content": 0.9488,
+          "Q": 0.5672,
+          "cnn_clean_before": 0.3445,
+          "cnn_clean_after": 0.2518,
+          "score": 1.1044,
+          "latency_s": 2.843
+        },
+        "experimental_art_direction": {
+          "kept_original": false,
+          "candidate": "exp_experimental_digital",
+          "strategy": "experimental_digital",
+          "l1_drift": 0.1407,
+          "V": 0.7227,
+          "P_content": 0.9078,
+          "Q": 0.6445,
+          "cnn_clean_before": 0.3445,
+          "cnn_clean_after": 0.3221,
+          "score": 1.1155,
+          "latency_s": 3.915
+        }
+      },
+      "cnn_ablation": {
+        "with_cnn_cand": "redesign_editorial_redesign",
+        "no_cnn_cand": "redesign_editorial_redesign",
+        "changed_decision": false,
+        "with_cnn_clean_after": 0.2518,
+        "no_cnn_clean_after": 0.2518
+      }
+    },
+    {
+      "id": "07_layered_design",
+      "style": "y2k_depthcore",
+      "modes": {
+        "technical_repair": {
+          "kept_original": false,
+          "candidate": "bal_tone_vib",
+          "strategy": "balanced_color_tone",
+          "l1_drift": 0.0353,
+          "V": 0.8993,
+          "P_content": 0.9999,
+          "Q": 0.6899,
+          "cnn_clean_before": 0.4893,
+          "cnn_clean_after": 0.4998,
+          "score": 1.0771,
+          "latency_s": 0.527
+        },
+        "professional_polish": {
+          "kept_original": false,
+          "candidate": "polish_depth_frame",
+          "strategy": "polish_depth",
+          "l1_drift": 0.0474,
+          "V": 0.8345,
+          "P_content": 0.9934,
+          "Q": 0.7424,
+          "cnn_clean_before": 0.4893,
+          "cnn_clean_after": 0.5937,
+          "score": 1.087,
+          "latency_s": 1.814
+        },
+        "creative_redesign": {
+          "kept_original": false,
+          "candidate": "redesign_high_impact_focal",
+          "strategy": "high_impact_focal",
+          "l1_drift": 0.0937,
+          "V": 0.8571,
+          "P_content": 0.9363,
+          "Q": 0.6956,
+          "cnn_clean_before": 0.4893,
+          "cnn_clean_after": 0.5125,
+          "score": 1.1517,
+          "latency_s": 3.754
+        },
+        "experimental_art_direction": {
+          "kept_original": false,
+          "candidate": "exp_atmospheric_depth",
+          "strategy": "atmospheric_depth",
+          "l1_drift": 0.1219,
+          "V": 0.6939,
+          "P_content": 0.8868,
+          "Q": 0.6029,
+          "cnn_clean_before": 0.4893,
+          "cnn_clean_after": 0.3835,
+          "score": 1.0479,
+          "latency_s": 4.023
+        }
+      },
+      "cnn_ablation": {
+        "with_cnn_cand": "redesign_high_impact_focal",
+        "no_cnn_cand": "redesign_high_impact_focal",
+        "changed_decision": false,
+        "with_cnn_clean_after": 0.5125,
+        "no_cnn_clean_after": 0.5125
+      }
+    },
+    {
+      "id": "08_album_cover_flat",
+      "style": "editorial",
+      "modes": {
+        "technical_repair": {
+          "kept_original": false,
+          "candidate": "bal_tone_vib",
+          "strategy": "balanced_color_tone",
+          "l1_drift": 0.0258,
+          "V": 0.7498,
+          "P_content": 0.9993,
+          "Q": 0.5792,
+          "cnn_clean_before": 0.3627,
+          "cnn_clean_after": 0.3213,
+          "score": 1.0299,
+          "latency_s": 0.53
+        },
+        "professional_polish": {
+          "kept_original": false,
+          "candidate": "bal_split_tone",
+          "strategy": "split_tone",
+          "l1_drift": 0.0216,
+          "V": 0.7884,
+          "P_content": 0.9989,
+          "Q": 0.586,
+          "cnn_clean_before": 0.3627,
+          "cnn_clean_after": 0.3323,
+          "score": 1.0692,
+          "latency_s": 1.818
+        },
+        "creative_redesign": {
+          "kept_original": false,
+          "candidate": "redesign_atmospheric_depth",
+          "strategy": "atmospheric_depth",
+          "l1_drift": 0.0878,
+          "V": 0.7106,
+          "P_content": 0.9707,
+          "Q": 0.5871,
+          "cnn_clean_before": 0.3627,
+          "cnn_clean_after": 0.3434,
+          "score": 1.0908,
+          "latency_s": 2.933
+        },
+        "experimental_art_direction": {
+          "kept_original": false,
+          "candidate": "exp_experimental_digital",
+          "strategy": "experimental_digital",
+          "l1_drift": 0.0753,
+          "V": 0.7984,
+          "P_content": 0.9261,
+          "Q": 0.6028,
+          "cnn_clean_before": 0.3627,
+          "cnn_clean_after": 0.3502,
+          "score": 1.1162,
+          "latency_s": 3.621
+        }
+      },
+      "cnn_ablation": {
+        "with_cnn_cand": "redesign_atmospheric_depth",
+        "no_cnn_cand": "redesign_high_impact_focal",
+        "changed_decision": true,
+        "with_cnn_clean_after": 0.3434,
+        "no_cnn_clean_after": 0.2755
+      }
+    },
+    {
+      "id": "09_transparent_png",
+      "style": "frutiger_aero",
+      "modes": {
+        "technical_repair": {
+          "kept_original": false,
+          "candidate": "cons_tone",
+          "strategy": "tonal_clarity",
+          "l1_drift": 0.0129,
+          "V": 0.8898,
+          "P_content": 0.9992,
+          "Q": 0.8994,
+          "cnn_clean_before": 0.6101,
+          "cnn_clean_after": 0.6143,
+          "score": 1.0985,
+          "latency_s": 0.712
+        },
+        "professional_polish": {
+          "kept_original": false,
+          "candidate": "bal_split_tone",
+          "strategy": "split_tone",
+          "l1_drift": 0.025,
+          "V": 0.929,
+          "P_content": 0.9976,
+          "Q": 0.9008,
+          "cnn_clean_before": 0.6101,
+          "cnn_clean_after": 0.6201,
+          "score": 1.1115,
+          "latency_s": 1.479
+        },
+        "creative_redesign": {
+          "kept_original": true,
+          "candidate": "orig",
+          "strategy": "original",
+          "l1_drift": 0.0,
+          "V": 0.83,
+          "P_content": 1.0,
+          "Q": 0.8957,
+          "cnn_clean_before": 0.6101,
+          "cnn_clean_after": 0.6101,
+          "score": 1.0958,
+          "latency_s": 2.746
+        },
+        "experimental_art_direction": {
+          "kept_original": false,
+          "candidate": "exp_retro_digital",
+          "strategy": "retro_digital",
+          "l1_drift": 0.0661,
+          "V": 0.8,
+          "P_content": 0.8887,
+          "Q": 0.5727,
+          "cnn_clean_before": 0.6101,
+          "cnn_clean_after": 0.1941,
+          "score": 1.0842,
+          "latency_s": 3.186
+        }
+      },
+      "cnn_ablation": {
+        "with_cnn_cand": "orig",
+        "no_cnn_cand": "orig",
+        "changed_decision": false,
+        "with_cnn_clean_after": 0.6101,
+        "no_cnn_clean_after": 0.6101
+      }
+    },
+    {
+      "id": "10_photo_blurry",
+      "style": "clean_professional",
+      "modes": {
+        "technical_repair": {
+          "kept_original": false,
+          "candidate": "bal_refine",
+          "strategy": "balanced_readability",
+          "l1_drift": 0.0188,
+          "V": 0.5816,
+          "P_content": 0.9873,
+          "Q": 0.1626,
+          "cnn_clean_before": 0.0131,
+          "cnn_clean_after": 0.0222,
+          "score": 0.8758,
+          "latency_s": 0.94
+        },
+        "professional_polish": {
+          "kept_original": false,
+          "candidate": "expr_vignette",
+          "strategy": "depth_focus",
+          "l1_drift": 0.0697,
+          "V": 0.7307,
+          "P_content": 0.9962,
+          "Q": 0.1691,
+          "cnn_clean_before": 0.0131,
+          "cnn_clean_after": 0.0117,
+          "score": 0.941,
+          "latency_s": 1.483
+        },
+        "creative_redesign": {
+          "kept_original": false,
+          "candidate": "redesign_high_impact_focal",
+          "strategy": "high_impact_focal",
+          "l1_drift": 0.0701,
+          "V": 0.6449,
+          "P_content": 0.6522,
+          "Q": 0.3693,
+          "cnn_clean_before": 0.0131,
+          "cnn_clean_after": 0.0772,
+          "score": 0.96,
+          "latency_s": 2.792
+        },
+        "experimental_art_direction": {
+          "kept_original": false,
+          "candidate": "exp_experimental_digital",
+          "strategy": "experimental_digital",
+          "l1_drift": 0.0573,
+          "V": 0.7124,
+          "P_content": 0.5105,
+          "Q": 0.514,
+          "cnn_clean_before": 0.0131,
+          "cnn_clean_after": 0.1743,
+          "score": 1.0084,
+          "latency_s": 2.965
+        }
+      },
+      "cnn_ablation": {
+        "with_cnn_cand": "redesign_high_impact_focal",
+        "no_cnn_cand": "redesign_high_impact_focal",
+        "changed_decision": false,
+        "with_cnn_clean_after": 0.0772,
+        "no_cnn_clean_after": 0.0772
+      }
+    }
+  ]
+}

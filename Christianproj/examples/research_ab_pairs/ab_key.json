@@ -1,0 +1,74 @@
+[
+  {
+    "case": "01_blurry_dull_poster",
+    "image": "examples\\research_ab_pairs\\01_blurry_dull_poster_blind_ab.png",
+    "option_A": "style_aware_cnn",
+    "option_B": "original"
+  },
+  {
+    "case": "02_blurry_y2k_cover",
+    "image": "examples\\research_ab_pairs\\02_blurry_y2k_cover_blind_ab.png",
+    "option_A": "original",
+    "option_B": "style_aware_cnn"
+  },
+  {
+    "case": "03_underexposed_graphic",
+    "image": "examples\\research_ab_pairs\\03_underexposed_graphic_blind_ab.png",
+    "option_A": "original",
+    "option_B": "style_aware_cnn"
+  },
+  {
+    "case": "04_weak_contrast",
+    "image": "examples\\research_ab_pairs\\04_weak_contrast_blind_ab.png",
+    "option_A": "style_aware_cnn",
+    "option_B": "original"
+  },
+  {
+    "case": "05_excessive_noise",
+    "image": "examples\\research_ab_pairs\\05_excessive_noise_blind_ab.png",
+    "option_A": "original",
+    "option_B": "style_aware_cnn"
+  },
+  {
+    "case": "06_jpeg_q14",
+    "image": "examples\\research_ab_pairs\\06_jpeg_q14_blind_ab.png",
+    "option_A": "original",
+    "option_B": "style_aware_cnn"
+  },
+  {
+    "case": "07_jpeg_q22",
+    "image": "examples\\research_ab_pairs\\07_jpeg_q22_blind_ab.png",
+    "option_A": "original",
+    "option_B": "style_aware_cnn"
+  },
+  {
+    "case": "08_transparent_logo",
+    "image": "examples\\research_ab_pairs\\08_transparent_logo_blind_ab.png",
+    "option_A": "original",
+    "option_B": "style_aware_cnn"
+  },
+  {
+    "case": "09_clean_master_preserve",
+    "image": "examples\\research_ab_pairs\\09_clean_master_preserve_blind_ab.png",
+    "option_A": "style_aware_cnn",
+    "option_B": "original"
+  },
+  {
+    "case": "10_clean_master_pro",
+    "image": "examples\\research_ab_pairs\\10_clean_master_pro_blind_ab.png",
+    "option_A": "original",
+    "option_B": "style_aware_cnn"
+  },
+  {
+    "case": "11_artistic_grain_grunge",
+    "image": "examples\\research_ab_pairs\\11_artistic_grain_grunge_blind_ab.png",
+    "option_A": "style_aware_cnn",
+    "option_B": "original"
+  },
+  {
+    "case": "12_layered_poster",
+    "image": "examples\\research_ab_pairs\\12_layered_poster_blind_ab.png",
+    "option_A": "style_aware_cnn",
+    "option_B": "original"
+  }
+]

@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.pytest_cache/
+.pytest_tmp/
+.tmp/
+.pip_cache/
+_audit_tmp/
+
+# Native C build intermediates & POSIX shared libraries
+*.obj
+*.exp
+*.lib
+*.pdb
+*.so
+*.dylib
+
+# Bundled external binaries, raw datasets & working files
+vendor/
+data/
+kadid10k/
+dist/
+build/
+.pyinstaller_build/
+.pyinstaller_cache/
+work/
+designqc_work/
+codebase.txt

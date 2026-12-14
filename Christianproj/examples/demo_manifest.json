@@ -1,0 +1,851 @@
+{
+  "source_path": "D:\\DesignQC-Project\\examples\\demo_input.png",
+  "source_sha256": "11c236803c6f0117d6f970f0ac8785bae16f1c727d32f61bae9c7e3266e1aa19",
+  "working_copy_path": "D:\\DesignQC-Project\\examples\\_refine_1796669112331_25040\\staged\\demo_input.png",
+  "photocraft_version": "photocraft-cli 0.24.3 (618d1b938, 2026-12-07)",
+  "created_at": "2026-12-07T18:45:11.870392+00:00",
+  "records": [
+    {
+      "seq": 1,
+      "timestamp": "2026-12-07T18:45:12.365669+00:00",
+      "method": "doc.open",
+      "command": null,
+      "params": {
+        "path": "D:\\DesignQC-Project\\examples\\_refine_1796669112331_25040\\staged\\demo_input.png",
+        "approveHighMemory": false
+      },
+      "ok": true,
+      "warnings": [],
+      "error": null,
+      "duration_ms": 9.688
+    },
+    {
+      "seq": 2,
+      "timestamp": "2026-12-07T18:45:12.366216+00:00",
+      "method": "doc.inspect",
+      "command": null,
+      "params": {
+        "index": 0
+      },
+      "ok": true,
+      "warnings": [],
+      "error": null,
+      "duration_ms": 0.414
+    },
+    {
+      "seq": 3,
+      "timestamp": "2026-12-07T18:45:12.428745+00:00",
+      "method": "doc.render",
+      "command": null,
+      "params": {
+        "maxSide": 512,
+        "index": 0
+      },
+      "ok": true,
+      "warnings": [],
+      "error": null,
+      "duration_ms": 6.785
+    },
+    {
+      "seq": 4,
+      "timestamp": "2026-12-07T18:45:12.483010+00:00",
+      "method": "doc.open",
+      "command": null,
+      "params": {
+        "path": "D:\\DesignQC-Project\\examples\\_refine_1796669112331_25040\\proxy.png",
+        "approveHighMemory": false
+      },
+      "ok": true,
+      "warnings": [],
+      "error": null,
+      "duration_ms": 8.487
+    },
+    {
+      "seq": 5,
+      "timestamp": "2026-12-07T18:45:12.483224+00:00",
+      "method": "doc.select",
+      "command": null,
+      "params": {
+        "index": 1
+      },
+      "ok": true,
+      "warnings": [],
+      "error": null,
+      "duration_ms": 0.141
+    },
+    {
+      "seq": 6,
+      "timestamp": "2026-12-07T18:45:12.501434+00:00",
+      "method": "engine.execute",
+      "command": "image.imageSize",
+      "params": {
+        "command": "image.imageSize",
+        "params": {
+          "width": 512,
+          "height": 512
+        }
+      },
+      "ok": true,
+      "warnings": [],
+      "error": null,
+      "duration_ms": 18.145
+    },
+    {
+      "seq": 7,
+      "timestamp": "2026-12-07T18:45:12.501708+00:00",
+      "method": "doc.inspect",
+      "command": null,
+      "params": {
+        "index": 1
+      },
+      "ok": true,
+      "warnings": [],
+      "error": null,
+      "duration_ms": 0.195
+    },
+    {
+      "seq": 8,
+      "timestamp": "2026-12-07T18:45:12.504118+00:00",
+      "method": "engine.execute",
+      "command": "layer.newAdjustmentLayer.brightnessContrast",
+      "params": {
+        "command": "layer.newAdjustmentLayer.brightnessContrast",
+        "params": {
+          "brightness": 2,
+          "contrast": 34
+        }
+      },
+      "ok": true,
+      "warnings": [],
+      "error": null,
+      "duration_ms": 0.21
+    },
+    {
+      "seq": 9,
+      "timestamp": "2026-12-07T18:45:12.511037+00:00",
+      "method": "doc.render",
+      "command": null,
+      "params": {
+        "maxSide": 512,
+        "index": 1
+      },
+      "ok": true,
+      "warnings": [],
+      "error": null,
+      "duration_ms": 6.817
+    },
+    {
+      "seq": 10,
+      "timestamp": "2026-12-07T18:45:12.559741+00:00",
+      "method": "doc.inspect",
+      "command": null,
+      "params": {
+        "index": 1
+      },
+      "ok": true,
+      "warnings": [],
+      "error": null,
+      "duration_ms": 0.357
+    },
+    {
+      "seq": 11,
+      "timestamp": "2026-12-07T18:45:12.559936+00:00",
+      "method": "engine.execute",
+      "command": "edit.undo",
+      "params": {
+        "command": "edit.undo",
+        "params": {}
+      },
+      "ok": true,
+      "warnings": [],
+      "error": null,
+      "duration_ms": 0.128
+    },
+    {
+      "seq": 12,
+      "timestamp": "2026-12-07T18:45:12.560137+00:00",
+      "method": "engine.execute",
+      "command": "layer.newAdjustmentLayer.levels",
+      "params": {
+        "command": "layer.newAdjustmentLayer.levels",
+        "params": {
+          "inBlack": 14,
+          "gamma": 1.06,
+          "inWhite": 242
+        }
+      },
+      "ok": true,
+      "warnings": [],
+      "error": null,
+      "duration_ms": 0.159
+    },
+    {
+      "seq": 13,
+      "timestamp": "2026-12-07T18:45:12.568572+00:00",
+      "method": "doc.render",
+      "command": null,
+      "params": {
+        "maxSide": 512,
+        "index": 1
+      },
+      "ok": true,
+      "warnings": [],
+      "error": null,
+      "duration_ms": 8.309
+    },
+    {
+      "seq": 14,
+      "timestamp": "2026-12-07T18:45:12.617975+00:00",
+      "method": "doc.inspect",
+      "command": null,
+      "params": {
+        "index": 1
+      },
+      "ok": true,
+      "warnings": [],
+      "error": null,
+      "duration_ms": 0.377
+    },
+    {
+      "seq": 15,
+      "timestamp": "2026-12-07T18:45:12.618190+00:00",
+      "method": "engine.execute",
+      "command": "edit.undo",
+      "params": {
+        "command": "edit.undo",
+        "params": {}
+      },
+      "ok": true,
+      "warnings": [],
+      "error": null,
+      "duration_ms": 0.153
+    },
+    {
+      "seq": 16,
+      "timestamp": "2026-12-07T18:45:12.618371+00:00",
+      "method": "engine.execute",
+      "command": "layer.newAdjustmentLayer.vibrance",
+      "params": {
+        "command": "layer.newAdjustmentLayer.vibrance",
+        "params": {
+          "vibrance": 9,
+          "saturation": 0
+        }
+      },
+      "ok": true,
+      "warnings": [],
+      "error": null,
+      "duration_ms": 0.14
+    },
+    {
+      "seq": 17,
+      "timestamp": "2026-12-07T18:45:12.637810+00:00",
+      "method": "doc.render",
+      "command": null,
+      "params": {
+        "maxSide": 512,
+        "index": 1
+      },
+      "ok": true,
+      "warnings": [],
+      "error": null,
+      "duration_ms": 19.302
+    },
+    {
+      "seq": 18,
+      "timestamp": "2026-12-07T18:45:12.691529+00:00",
+      "method": "doc.inspect",
+      "command": null,
+      "params": {
+        "index": 1
+      },
+      "ok": true,
+      "warnings": [],
+      "error": null,
+      "duration_ms": 0.266
+    },
+    {
+      "seq": 19,
+      "timestamp": "2026-12-07T18:45:12.691689+00:00",
+      "method": "engine.execute",
+      "command": "edit.undo",
+      "params": {
+        "command": "edit.undo",
+        "params": {}
+      },
+      "ok": true,
+      "warnings": [],
+      "error": null,
+      "duration_ms": 0.116
+    },
+    {
+      "seq": 20,
+      "timestamp": "2026-12-07T18:45:12.691839+00:00",
+      "method": "engine.execute",
+      "command": "layer.select",
+      "params": {
+        "command": "layer.select",
+        "params": {
+          "layer": 4
+        }
+      },
+      "ok": true,
+      "warnings": [],
+      "error": null,
+      "duration_ms": 0.105
+    },
+    {
+      "seq": 21,
+      "timestamp": "2026-12-07T18:45:12.709952+00:00",
+      "method": "engine.execute",
+      "command": "filter.sharpen.unsharpMask",
+      "params": {
+        "command": "filter.sharpen.unsharpMask",
+        "params": {
+          "amount": 75,
+          "radius": 0.88,
+          "threshold": 1
+        }
+      },
+      "ok": true,
+      "warnings": [],
+      "error": null,
+      "duration_ms": 18.052
+    },
+    {
+      "seq": 22,
+      "timestamp": "2026-12-07T18:45:12.716137+00:00",
+      "method": "doc.render",
+      "command": null,
+      "params": {
+        "maxSide": 512,
+        "index": 1
+      },
+      "ok": true,
+      "warnings": [],
+      "error": null,
+      "duration_ms": 6.056
+    },
+    {
+      "seq": 23,
+      "timestamp": "2026-12-07T18:45:12.766266+00:00",
+      "method": "doc.inspect",
+      "command": null,
+      "params": {
+        "index": 1
+      },
+      "ok": true,
+      "warnings": [],
+      "error": null,
+      "duration_ms": 0.232
+    },
+    {
+      "seq": 24,
+      "timestamp": "2026-12-07T18:45:12.766417+00:00",
+      "method": "engine.execute",
+      "command": "edit.undo",
+      "params": {
+        "command": "edit.undo",
+        "params": {}
+      },
+      "ok": true,
+      "warnings": [],
+      "error": null,
+      "duration_ms": 0.105
+    },
+    {
+      "seq": 25,
+      "timestamp": "2026-12-07T18:45:12.766541+00:00",
+      "method": "engine.execute",
+      "command": "layer.select",
+      "params": {
+        "command": "layer.select",
+        "params": {
+          "layer": 4
+        }
+      },
+      "ok": true,
+      "warnings": [],
+      "error": null,
+      "duration_ms": 0.078
+    },
+    {
+      "seq": 26,
+      "timestamp": "2026-12-07T18:45:12.782601+00:00",
+      "method": "engine.execute",
+      "command": "filter.sharpen.unsharpMask",
+      "params": {
+        "command": "filter.sharpen.unsharpMask",
+        "params": {
+          "amount": 125,
+          "radius": 1.12,
+          "threshold": 1
+        }
+      },
+      "ok": true,
+      "warnings": [],
+      "error": null,
+      "duration_ms": 15.999
+    },
+    {
+      "seq": 27,
+      "timestamp": "2026-12-07T18:45:12.790060+00:00",
+      "method": "doc.render",
+      "command": null,
+      "params": {
+        "maxSide": 512,
+        "index": 1
+      },
+      "ok": true,
+      "warnings": [],
+      "error": null,
+      "duration_ms": 7.283
+    },
+    {
+      "seq": 28,
+      "timestamp": "2026-12-07T18:45:12.848181+00:00",
+      "method": "doc.inspect",
+      "command": null,
+      "params": {
+        "index": 1
+      },
+      "ok": true,
+      "warnings": [],
+      "error": null,
+      "duration_ms": 0.236
+    },
+    {
+      "seq": 29,
+      "timestamp": "2026-12-07T18:45:12.848341+00:00",
+      "method": "engine.execute",
+      "command": "edit.undo",
+      "params": {
+        "command": "edit.undo",
+        "params": {}
+      },
+      "ok": true,
+      "warnings": [],
+      "error": null,
+      "duration_ms": 0.115
+    },
+    {
+      "seq": 30,
+      "timestamp": "2026-12-07T18:45:12.848478+00:00",
+      "method": "engine.execute",
+      "command": "layer.select",
+      "params": {
+        "command": "layer.select",
+        "params": {
+          "layer": 4
+        }
+      },
+      "ok": true,
+      "warnings": [],
+      "error": null,
+      "duration_ms": 0.088
+    },
+    {
+      "seq": 31,
+      "timestamp": "2026-12-07T18:45:12.866171+00:00",
+      "method": "engine.execute",
+      "command": "filter.sharpen.unsharpMask",
+      "params": {
+        "command": "filter.sharpen.unsharpMask",
+        "params": {
+          "amount": 185,
+          "radius": 1.36,
+          "threshold": 1
+        }
+      },
+      "ok": true,
+      "warnings": [],
+      "error": null,
+      "duration_ms": 17.64
+    },
+    {
+      "seq": 32,
+      "timestamp": "2026-12-07T18:45:12.872629+00:00",
+      "method": "doc.render",
+      "command": null,
+      "params": {
+        "maxSide": 512,
+        "index": 1
+      },
+      "ok": true,
+      "warnings": [],
+      "error": null,
+      "duration_ms": 6.314
+    },
+    {
+      "seq": 33,
+      "timestamp": "2026-12-07T18:45:12.926661+00:00",
+      "method": "doc.inspect",
+      "command": null,
+      "params": {
+        "index": 1
+      },
+      "ok": true,
+      "warnings": [],
+      "error": null,
+      "duration_ms": 0.225
+    },
+    {
+      "seq": 34,
+      "timestamp": "2026-12-07T18:45:12.926814+00:00",
+      "method": "engine.execute",
+      "command": "edit.undo",
+      "params": {
+        "command": "edit.undo",
+        "params": {}
+      },
+      "ok": true,
+      "warnings": [],
+      "error": null,
+      "duration_ms": 0.111
+    },
+    {
+      "seq": 35,
+      "timestamp": "2026-12-07T18:45:12.926945+00:00",
+      "method": "engine.execute",
+      "command": "layer.select",
+      "params": {
+        "command": "layer.select",
+        "params": {
+          "layer": 4
+        }
+      },
+      "ok": true,
+      "warnings": [],
+      "error": null,
+      "duration_ms": 0.086
+    },
+    {
+      "seq": 36,
+      "timestamp": "2026-12-07T18:45:12.945024+00:00",
+      "method": "engine.execute",
+      "command": "filter.sharpen.unsharpMask",
+      "params": {
+        "command": "filter.sharpen.unsharpMask",
+        "params": {
+          "amount": 125,
+          "radius": 1.12,
+          "threshold": 1
+        }
+      },
+      "ok": true,
+      "warnings": [],
+      "error": null,
+      "duration_ms": 18.007
+    },
+    {
+      "seq": 37,
+      "timestamp": "2026-12-07T18:45:12.945252+00:00",
+      "method": "engine.execute",
+      "command": "layer.newAdjustmentLayer.brightnessContrast",
+      "params": {
+        "command": "layer.newAdjustmentLayer.brightnessContrast",
+        "params": {
+          "brightness": 2,
+          "contrast": 34
+        }
+      },
+      "ok": true,
+      "warnings": [],
+      "error": null,
+      "duration_ms": 0.165
+    },
+    {
+      "seq": 38,
+      "timestamp": "2026-12-07T18:45:12.945493+00:00",
+      "method": "engine.execute",
+      "command": "layer.newAdjustmentLayer.vibrance",
+      "params": {
+        "command": "layer.newAdjustmentLayer.vibrance",
+        "params": {
+          "vibrance": 9,
+          "saturation": 0
+        }
+      },
+      "ok": true,
+      "warnings": [],
+      "error": null,
+      "duration_ms": 0.196
+    },
+    {
+      "seq": 39,
+      "timestamp": "2026-12-07T18:45:12.965567+00:00",
+      "method": "doc.render",
+      "command": null,
+      "params": {
+        "maxSide": 512,
+        "index": 1
+      },
+      "ok": true,
+      "warnings": [],
+      "error": null,
+      "duration_ms": 19.873
+    },
+    {
+      "seq": 40,
+      "timestamp": "2026-12-07T18:45:13.020279+00:00",
+      "method": "doc.inspect",
+      "command": null,
+      "params": {
+        "index": 1
+      },
+      "ok": true,
+      "warnings": [],
+      "error": null,
+      "duration_ms": 0.285
+    },
+    {
+      "seq": 41,
+      "timestamp": "2026-12-07T18:45:13.020450+00:00",
+      "method": "engine.execute",
+      "command": "edit.undo",
+      "params": {
+        "command": "edit.undo",
+        "params": {}
+      },
+      "ok": true,
+      "warnings": [],
+      "error": null,
+      "duration_ms": 0.123
+    },
+    {
+      "seq": 42,
+      "timestamp": "2026-12-07T18:45:13.020683+00:00",
+      "method": "engine.execute",
+      "command": "edit.undo",
+      "params": {
+        "command": "edit.undo",
+        "params": {}
+      },
+      "ok": true,
+      "warnings": [],
+      "error": null,
+      "duration_ms": 0.182
+    },
+    {
+      "seq": 43,
+      "timestamp": "2026-12-07T18:45:13.020839+00:00",
+      "method": "engine.execute",
+      "command": "edit.undo",
+      "params": {
+        "command": "edit.undo",
+        "params": {}
+      },
+      "ok": true,
+      "warnings": [],
+      "error": null,
+      "duration_ms": 0.123
+    },
+    {
+      "seq": 44,
+      "timestamp": "2026-12-07T18:45:13.020999+00:00",
+      "method": "engine.execute",
+      "command": "layer.select",
+      "params": {
+        "command": "layer.select",
+        "params": {
+          "layer": 4
+        }
+      },
+      "ok": true,
+      "warnings": [],
+      "error": null,
+      "duration_ms": 0.115
+    },
+    {
+      "seq": 45,
+      "timestamp": "2026-12-07T18:45:13.039873+00:00",
+      "method": "engine.execute",
+      "command": "filter.sharpen.unsharpMask",
+      "params": {
+        "command": "filter.sharpen.unsharpMask",
+        "params": {
+          "amount": 125,
+          "radius": 1.12,
+          "threshold": 1
+        }
+      },
+      "ok": true,
+      "warnings": [],
+      "error": null,
+      "duration_ms": 18.825
+    },
+    {
+      "seq": 46,
+      "timestamp": "2026-12-07T18:45:13.040064+00:00",
+      "method": "engine.execute",
+      "command": "layer.newAdjustmentLayer.brightnessContrast",
+      "params": {
+        "command": "layer.newAdjustmentLayer.brightnessContrast",
+        "params": {
+          "brightness": 2,
+          "contrast": 34
+        }
+      },
+      "ok": true,
+      "warnings": [],
+      "error": null,
+      "duration_ms": 0.141
+    },
+    {
+      "seq": 47,
+      "timestamp": "2026-12-07T18:45:13.047463+00:00",
+      "method": "doc.render",
+      "command": null,
+      "params": {
+        "maxSide": 512,
+        "index": 1
+      },
+      "ok": true,
+      "warnings": [],
+      "error": null,
+      "duration_ms": 7.228
+    },
+    {
+      "seq": 48,
+      "timestamp": "2026-12-07T18:45:13.095028+00:00",
+      "method": "doc.inspect",
+      "command": null,
+      "params": {
+        "index": 1
+      },
+      "ok": true,
+      "warnings": [],
+      "error": null,
+      "duration_ms": 0.255
+    },
+    {
+      "seq": 49,
+      "timestamp": "2026-12-07T18:45:13.095174+00:00",
+      "method": "engine.execute",
+      "command": "edit.undo",
+      "params": {
+        "command": "edit.undo",
+        "params": {}
+      },
+      "ok": true,
+      "warnings": [],
+      "error": null,
+      "duration_ms": 0.105
+    },
+    {
+      "seq": 50,
+      "timestamp": "2026-12-07T18:45:13.095283+00:00",
+      "method": "engine.execute",
+      "command": "edit.undo",
+      "params": {
+        "command": "edit.undo",
+        "params": {}
+      },
+      "ok": true,
+      "warnings": [],
+      "error": null,
+      "duration_ms": 0.082
+    },
+    {
+      "seq": 51,
+      "timestamp": "2026-12-07T18:45:13.099363+00:00",
+      "method": "doc.close",
+      "command": null,
+      "params": {
+        "index": 1
+      },
+      "ok": true,
+      "warnings": [],
+      "error": null,
+      "duration_ms": 4.037
+    },
+    {
+      "seq": 52,
+      "timestamp": "2026-12-07T18:45:13.099495+00:00",
+      "method": "doc.select",
+      "command": null,
+      "params": {
+        "index": 0
+      },
+      "ok": true,
+      "warnings": [],
+      "error": null,
+      "duration_ms": 0.086
+    },
+    {
+      "seq": 53,
+      "timestamp": "2026-12-07T18:45:13.099635+00:00",
+      "method": "engine.execute",
+      "command": "layer.select",
+      "params": {
+        "command": "layer.select",
+        "params": {
+          "layer": 2
+        }
+      },
+      "ok": true,
+      "warnings": [],
+      "error": null,
+      "duration_ms": 0.087
+    },
+    {
+      "seq": 54,
+      "timestamp": "2026-12-07T18:45:13.117936+00:00",
+      "method": "engine.execute",
+      "command": "filter.sharpen.unsharpMask",
+      "params": {
+        "command": "filter.sharpen.unsharpMask",
+        "params": {
+          "amount": 185,
+          "radius": 1.7,
+          "threshold": 1
+        }
+      },
+      "ok": true,
+      "warnings": [],
+      "error": null,
+      "duration_ms": 18.251
+    },
+    {
+      "seq": 55,
+      "timestamp": "2026-12-07T18:45:13.238722+00:00",
+      "method": "doc.save",
+      "command": null,
+      "params": {
+        "path": "D:\\DesignQC-Project\\examples\\demo_refined.png",
+        "index": 0
+      },
+      "ok": true,
+      "warnings": [],
+      "error": null,
+      "duration_ms": 118.703
+    },
+    {
+      "seq": 56,
+      "timestamp": "2026-12-07T18:45:13.313463+00:00",
+      "method": "doc.save",
+      "command": null,
+      "params": {
+        "path": "D:\\DesignQC-Project\\examples\\demo_refined.pcraft",
+        "index": 0
+      },
+      "ok": true,
+      "warnings": [],
+      "error": null,
+      "duration_ms": 72.831
+    },
+    {
+      "seq": 57,
+      "timestamp": "2026-12-07T18:45:13.359601+00:00",
+      "method": "doc.close",
+      "command": null,
+      "params": {
+        "index": 0
+      },
+      "ok": true,
+      "warnings": [],
+      "error": null,
+      "duration_ms": 3.17
+    }
+  ]
+}

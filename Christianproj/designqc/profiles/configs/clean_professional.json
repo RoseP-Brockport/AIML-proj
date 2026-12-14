@@ -1,0 +1,33 @@
+{
+  "id": "clean_professional",
+  "display_name": "Clean / Professional",
+  "description": "Clear visual hierarchy, restrained effects, improved alignment and margins, and balanced contrast.",
+  "weights": {
+    "wQ": 0.34,
+    "wC": 0.22,
+    "wL": 0.22,
+    "wP": 0.25,
+    "wD": 0.22
+  },
+  "allowed_effects": [
+    "unsharpMask",
+    "despeckle",
+    "dropShadow",
+    "vignette",
+    "splitToning",
+    "chromeSheen"
+  ],
+  "max_effect_intensity": 0.90,
+  "max_operations": 3,
+  "allow_composition_move": true,
+  "max_position_shift_ratio": 0.08,
+  "max_scale_delta": 0.08,
+  "min_preservation": 0.72,
+  "tolerated_defects": [],
+  "color_constraints": {
+    "max_contrast_delta": 22,
+    "max_brightness_delta": 18,
+    "max_vibrance_delta": 20,
+    "color_balance_preset": null
+  }
+}

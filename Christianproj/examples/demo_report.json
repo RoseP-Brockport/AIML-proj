@@ -1,0 +1,478 @@
+﻿{
+  "source_path": "D:\\DesignQC-Project\\examples\\demo_input.png",
+  "output_path": "D:\\DesignQC-Project\\examples\\demo_refined.png",
+  "editable_path": "D:\\DesignQC-Project\\examples\\demo_refined.pcraft",
+  "manifest_path": "D:\\DesignQC-Project\\examples\\demo_manifest.json",
+  "processing_mode": "flat",
+  "kept_original": false,
+  "source_intact": true,
+  "latency_s": 1.06,
+  "selected_candidate": {
+    "candidate_id": "sharpen_2",
+    "label": "Controlled Sharpen (185%)",
+    "operations": [
+      {
+        "kind": "effect",
+        "name": "unsharpMask",
+        "params": {
+          "amount": 185,
+          "radius": 1.7,
+          "threshold": 1
+        },
+        "as_layer": false
+      }
+    ],
+    "score": 0.5182
+  },
+  "initial_qa": {
+    "image_size": [
+      640,
+      640
+    ],
+    "patch_size": 32,
+    "patches_analyzed": 8,
+    "clean_score": 0.0128,
+    "cnn_quality_score": 0.0128,
+    "cv_metrics": {
+      "laplacian_sharpness": 1.9,
+      "noise_sigma_est": 0.033,
+      "jpeg_blockiness": 1.1855,
+      "contrast_rms": 11.068,
+      "dynamic_range_p5_p95": 28.0,
+      "mean_luminance": 170.24,
+      "shadow_clip_ratio": 0.0,
+      "highlight_clip_ratio": 0.0,
+      "saturation_mean": 0.429,
+      "color_cast_spread": 75.451
+    },
+    "defects": [
+      {
+        "defect_type": "blur",
+        "patch_count": 8,
+        "affected_ratio": 1.0,
+        "max_model_score": 0.9775,
+        "mean_calibrated_prob": 0.8638,
+        "severity": "high",
+        "affected_regions": [
+          [
+            404,
+            202,
+            32,
+            32
+          ],
+          [
+            303,
+            202,
+            32,
+            32
+          ],
+          [
+            404,
+            404,
+            32,
+            32
+          ],
+          [
+            303,
+            404,
+            32,
+            32
+          ],
+          [
+            303,
+            303,
+            32,
+            32
+          ],
+          [
+            101,
+            202,
+            32,
+            32
+          ]
+        ],
+        "recommended_operation": "unsharpMask"
+      }
+    ],
+    "recommended_operations": [
+      {
+        "trigger": "cnn:blur",
+        "operation": "unsharpMask",
+        "suggested_params": {
+          "amount": 45,
+          "radius": 1.1,
+          "threshold": 2
+        },
+        "severity": "high"
+      },
+      {
+        "trigger": "cv:low_contrast",
+        "operation": "brightnessContrast",
+        "suggested_params": {
+          "brightness": 4,
+          "contrast": 14
+        },
+        "severity": "moderate"
+      }
+    ],
+    "calibration_note": "model_score is raw uncalibrated softmax output; calibrated_prob applies validation temperature scaling."
+  },
+  "final_qa": {
+    "image_size": [
+      640,
+      640
+    ],
+    "patch_size": 32,
+    "patches_analyzed": 8,
+    "clean_score": 0.0134,
+    "cnn_quality_score": 0.0134,
+    "cv_metrics": {
+      "laplacian_sharpness": 8.297,
+      "noise_sigma_est": 0.081,
+      "jpeg_blockiness": 1.1309,
+      "contrast_rms": 11.975,
+      "dynamic_range_p5_p95": 29.0,
+      "mean_luminance": 170.234,
+      "shadow_clip_ratio": 0.0,
+      "highlight_clip_ratio": 0.0,
+      "saturation_mean": 0.4316,
+      "color_cast_spread": 75.428
+    },
+    "defects": [
+      {
+        "defect_type": "blur",
+        "patch_count": 6,
+        "affected_ratio": 0.75,
+        "max_model_score": 0.9572,
+        "mean_calibrated_prob": 0.8052,
+        "severity": "high",
+        "affected_regions": [
+          [
+            303,
+            202,
+            32,
+            32
+          ],
+          [
+            303,
+            404,
+            32,
+            32
+          ],
+          [
+            303,
+            303,
+            32,
+            32
+          ],
+          [
+            404,
+            404,
+            32,
+            32
+          ],
+          [
+            606,
+            606,
+            32,
+            32
+          ],
+          [
+            505,
+            606,
+            32,
+            32
+          ]
+        ],
+        "recommended_operation": "unsharpMask"
+      },
+      {
+        "defect_type": "jpeg_artifacts",
+        "patch_count": 2,
+        "affected_ratio": 0.25,
+        "max_model_score": 0.9089,
+        "mean_calibrated_prob": 0.6411,
+        "severity": "moderate",
+        "affected_regions": [
+          [
+            404,
+            202,
+            32,
+            32
+          ],
+          [
+            101,
+            202,
+            32,
+            32
+          ]
+        ],
+        "recommended_operation": "despeckle"
+      }
+    ],
+    "recommended_operations": [
+      {
+        "trigger": "cnn:blur",
+        "operation": "unsharpMask",
+        "suggested_params": {
+          "amount": 45,
+          "radius": 1.1,
+          "threshold": 2
+        },
+        "severity": "high"
+      },
+      {
+        "trigger": "cnn:jpeg_artifacts",
+        "operation": "despeckle",
+        "suggested_params": {},
+        "severity": "moderate"
+      },
+      {
+        "trigger": "cv:low_contrast",
+        "operation": "brightnessContrast",
+        "suggested_params": {
+          "brightness": 4,
+          "contrast": 14
+        },
+        "severity": "moderate"
+      }
+    ],
+    "calibration_note": "model_score is raw uncalibrated softmax output; calibrated_prob applies validation temperature scaling."
+  },
+  "candidates": [
+    {
+      "candidate_id": "orig",
+      "label": "Original (Unchanged)",
+      "is_original": true,
+      "Q": 0.1654,
+      "C": 0.4032,
+      "L": 0.7428,
+      "P": 1.0,
+      "D": 0.0,
+      "total_score": 0.4932,
+      "rejected": false,
+      "rejection_reason": null,
+      "cnn_clean_score": 0.0135,
+      "cv_metrics": {
+        "laplacian_sharpness": 4.531,
+        "noise_sigma_est": 0.038,
+        "jpeg_blockiness": 1.3405,
+        "contrast_rms": 11.063,
+        "dynamic_range_p5_p95": 27.0,
+        "mean_luminance": 170.264,
+        "shadow_clip_ratio": 0.0,
+        "highlight_clip_ratio": 0.0,
+        "saturation_mean": 0.429,
+        "color_cast_spread": 75.429
+      }
+    },
+    {
+      "candidate_id": "tone_0",
+      "label": "Contrast Boost",
+      "is_original": false,
+      "Q": 0.1994,
+      "C": 0.4067,
+      "L": 0.7403,
+      "P": 0.9903,
+      "D": 0.0306,
+      "total_score": 0.4954,
+      "rejected": false,
+      "rejection_reason": null,
+      "cnn_clean_score": 0.0141,
+      "cv_metrics": {
+        "laplacian_sharpness": 5.533,
+        "noise_sigma_est": 0.042,
+        "jpeg_blockiness": 1.0319,
+        "contrast_rms": 12.655,
+        "dynamic_range_p5_p95": 30.0,
+        "mean_luminance": 178.247,
+        "shadow_clip_ratio": 0.0,
+        "highlight_clip_ratio": 0.0,
+        "saturation_mean": 0.4675,
+        "color_cast_spread": 86.833
+      }
+    },
+    {
+      "candidate_id": "tone_1",
+      "label": "Levels Punch",
+      "is_original": false,
+      "Q": 0.1948,
+      "C": 0.4016,
+      "L": 0.7423,
+      "P": 0.9937,
+      "D": 0.0286,
+      "total_score": 0.4943,
+      "rejected": false,
+      "rejection_reason": null,
+      "cnn_clean_score": 0.0132,
+      "cv_metrics": {
+        "laplacian_sharpness": 4.931,
+        "noise_sigma_est": 0.044,
+        "jpeg_blockiness": 1.0497,
+        "contrast_rms": 12.017,
+        "dynamic_range_p5_p95": 29.0,
+        "mean_luminance": 178.193,
+        "shadow_clip_ratio": 0.0,
+        "highlight_clip_ratio": 0.0,
+        "saturation_mean": 0.4457,
+        "color_cast_spread": 81.908
+      }
+    },
+    {
+      "candidate_id": "tone_2",
+      "label": "Gentle Vibrance",
+      "is_original": false,
+      "Q": 0.1883,
+      "C": 0.4036,
+      "L": 0.7428,
+      "P": 0.998,
+      "D": 0.0173,
+      "total_score": 0.4965,
+      "rejected": false,
+      "rejection_reason": null,
+      "cnn_clean_score": 0.0136,
+      "cv_metrics": {
+        "laplacian_sharpness": 4.045,
+        "noise_sigma_est": 0.037,
+        "jpeg_blockiness": 1.0385,
+        "contrast_rms": 11.026,
+        "dynamic_range_p5_p95": 27.0,
+        "mean_luminance": 169.787,
+        "shadow_clip_ratio": 0.0,
+        "highlight_clip_ratio": 0.0,
+        "saturation_mean": 0.438,
+        "color_cast_spread": 76.946
+      }
+    },
+    {
+      "candidate_id": "sharpen_0",
+      "label": "Controlled Sharpen (75%)",
+      "is_original": false,
+      "Q": 0.2058,
+      "C": 0.4059,
+      "L": 0.7428,
+      "P": 0.9984,
+      "D": 0.0157,
+      "total_score": 0.5036,
+      "rejected": false,
+      "rejection_reason": null,
+      "cnn_clean_score": 0.0148,
+      "cv_metrics": {
+        "laplacian_sharpness": 6.531,
+        "noise_sigma_est": 0.058,
+        "jpeg_blockiness": 1.0806,
+        "contrast_rms": 11.226,
+        "dynamic_range_p5_p95": 28.0,
+        "mean_luminance": 170.237,
+        "shadow_clip_ratio": 0.0,
+        "highlight_clip_ratio": 0.0,
+        "saturation_mean": 0.4295,
+        "color_cast_spread": 75.402
+      }
+    },
+    {
+      "candidate_id": "sharpen_1",
+      "label": "Controlled Sharpen (125%)",
+      "is_original": false,
+      "Q": 0.2253,
+      "C": 0.4073,
+      "L": 0.7428,
+      "P": 0.9966,
+      "D": 0.0162,
+      "total_score": 0.5102,
+      "rejected": false,
+      "rejection_reason": null,
+      "cnn_clean_score": 0.0175,
+      "cv_metrics": {
+        "laplacian_sharpness": 10.533,
+        "noise_sigma_est": 0.075,
+        "jpeg_blockiness": 1.0766,
+        "contrast_rms": 11.491,
+        "dynamic_range_p5_p95": 28.0,
+        "mean_luminance": 170.236,
+        "shadow_clip_ratio": 0.0,
+        "highlight_clip_ratio": 0.0,
+        "saturation_mean": 0.4302,
+        "color_cast_spread": 75.397
+      }
+    },
+    {
+      "candidate_id": "sharpen_2",
+      "label": "Controlled Sharpen (185%)",
+      "is_original": false,
+      "Q": 0.2482,
+      "C": 0.4138,
+      "L": 0.7428,
+      "P": 0.992,
+      "D": 0.017,
+      "total_score": 0.5182,
+      "rejected": false,
+      "rejection_reason": null,
+      "cnn_clean_score": 0.0205,
+      "cv_metrics": {
+        "laplacian_sharpness": 18.051,
+        "noise_sigma_est": 0.096,
+        "jpeg_blockiness": 1.0753,
+        "contrast_rms": 12.005,
+        "dynamic_range_p5_p95": 30.0,
+        "mean_luminance": 170.235,
+        "shadow_clip_ratio": 0.0,
+        "highlight_clip_ratio": 0.0,
+        "saturation_mean": 0.4317,
+        "color_cast_spread": 75.391
+      }
+    },
+    {
+      "candidate_id": "combo_balanced",
+      "label": "Balanced Refine (Tone + Vibrance + Clarify)",
+      "is_original": false,
+      "Q": 0.2395,
+      "C": 0.4115,
+      "L": 0.7399,
+      "P": 0.9753,
+      "D": 0.0621,
+      "total_score": 0.4988,
+      "rejected": false,
+      "rejection_reason": null,
+      "cnn_clean_score": 0.0225,
+      "cv_metrics": {
+        "laplacian_sharpness": 13.971,
+        "noise_sigma_est": 0.084,
+        "jpeg_blockiness": 1.0348,
+        "contrast_rms": 13.085,
+        "dynamic_range_p5_p95": 31.0,
+        "mean_luminance": 177.68,
+        "shadow_clip_ratio": 0.0,
+        "highlight_clip_ratio": 0.0,
+        "saturation_mean": 0.4769,
+        "color_cast_spread": 88.381
+      }
+    },
+    {
+      "candidate_id": "combo_tone_sharpen",
+      "label": "Tone + Controlled Sharpen",
+      "is_original": false,
+      "Q": 0.2395,
+      "C": 0.4112,
+      "L": 0.7404,
+      "P": 0.9884,
+      "D": 0.0462,
+      "total_score": 0.5061,
+      "rejected": false,
+      "rejection_reason": null,
+      "cnn_clean_score": 0.0221,
+      "cv_metrics": {
+        "laplacian_sharpness": 14.086,
+        "noise_sigma_est": 0.083,
+        "jpeg_blockiness": 1.0408,
+        "contrast_rms": 13.15,
+        "dynamic_range_p5_p95": 31.0,
+        "mean_luminance": 178.208,
+        "shadow_clip_ratio": 0.0,
+        "highlight_clip_ratio": 0.0,
+        "saturation_mean": 0.4686,
+        "color_cast_spread": 86.79
+      }
+    }
+  ]
+}
