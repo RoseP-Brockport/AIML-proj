@@ -761,6 +761,12 @@ def refine_artwork(
     elif strategy:
         strat_matches = [e for e in valid if eval_by_id[e.candidate_id].strategy == strategy]
         if strat_matches:
+            if force_composition:
+                moved_strat = [
+                    e for e in strat_matches
+                    if any(op.kind == "transform" for op in eval_by_id[e.candidate_id].operations)
+                ]
+                strat_matches = moved_strat or strat_matches
             chosen_eval = max(strat_matches, key=lambda e: e.total_score)
         elif valid:
             chosen_eval = max(valid, key=lambda e: e.total_score)

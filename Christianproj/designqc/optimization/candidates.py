@@ -231,7 +231,7 @@ def _build_art_direction_candidates(
             ops.append(_effect_op("scanlineDither", sd_p))
 
         # Joint Mode A layout transformation (editorial strategy or Force Composition Editing)
-        should_move = allow_composition and doc.processing_mode == ProcessingMode.LAYERED and (
+        should_move = (allow_composition or force_composition) and doc.processing_mode == ProcessingMode.LAYERED and (
             force_composition or strat.strategy_id == "editorial_redesign"
         )
         if should_move:
@@ -274,15 +274,21 @@ def _build_art_direction_candidates(
         ("thermalInfrared", "Thermal Infrared Spectrum", "thermal_transform", {"intensity": round(min(0.84, 0.52 + 0.22 * s), 2), "protect_text": True}),
     ]
     # Pick top 2 matching dramatic candidates in creative_redesign, or all 6 in experimental_art_direction
-    chosen_dramatic = dramatic_specs if is_exp else (
+    chosen_dramatic = list(dramatic_specs) if is_exp else (
         [dramatic_specs[1], dramatic_specs[4]] if style_id in {"minimalist", "editorial", "clean_professional", "genx_softclub"}
         else [dramatic_specs[0], dramatic_specs[3]]
     )
+    if requested_strategy:
+        req_dramatic = [spec for spec in dramatic_specs if spec[2] == requested_strategy]
+        if req_dramatic:
+            chosen_dramatic = req_dramatic + [spec for spec in chosen_dramatic if spec[2] != requested_strategy]
+    dramatic_cands: list[CandidateConfig] = []
     for eff_id, title, strat_tag, eff_p in chosen_dramatic:
+        eff_params = dict(eff_p)
         if prot_list:
-            eff_p["protected_regions"] = prot_list
-        d_ops: list[OperationSpec] = [_effect_op(eff_id, eff_p)]
-        if allow_composition and force_composition and doc.processing_mode == ProcessingMode.LAYERED:
+            eff_params["protected_regions"] = prot_list
+        d_ops: list[OperationSpec] = [_effect_op(eff_id, eff_params)]
+        if force_composition and doc.processing_mode == ProcessingMode.LAYERED:
             fmoves = propose_composition_moves(doc.iter_layers(), doc.width, doc.height, roles, force=True)
             if fmoves:
                 for m in reversed(fmoves[0]):
@@ -290,16 +296,19 @@ def _build_art_direction_candidates(
                         d_ops.insert(0, OperationSpec("transform", "scale", {"layer_id": m.layer_id, "scaleX": m.scale_x, "scaleY": m.scale_y, "dx": m.dx, "dy": m.dy}))
                     else:
                         d_ops.insert(0, OperationSpec("transform", "translate", {"layer_id": m.layer_id, "dx": m.dx, "dy": m.dy}))
-        out.append(
-            CandidateConfig(
-                f"{'exp' if is_exp else 'redesign'}_{strat_tag}",
-                title,
-                d_ops,
-                tier="expressive",
-                strategy=strat_tag,
-                rationale=f"Dramatic style transformation applying {title} while protecting text clarity",
-            )
+        cand = CandidateConfig(
+            f"{'exp' if is_exp else 'redesign'}_{strat_tag}",
+            title,
+            d_ops,
+            tier="expressive",
+            strategy=strat_tag,
+            rationale=f"Dramatic style transformation applying {title} while protecting text clarity",
         )
+        if requested_strategy and strat_tag == requested_strategy:
+            out.insert(0, cand)
+        else:
+            dramatic_cands.append(cand)
+    out.extend(dramatic_cands)
 
     return out
 
@@ -874,7 +883,14 @@ def generate_candidates(
                 )
             )
 
-        if "risographOverprint" in allowed_fx and not preserve_faded:
+        if (
+            "risographOverprint" in allowed_fx
+            and not preserve_faded
+            and (
+                style_id in {"editorial", "grunge_experimental", "retro_digital", "minimalist"}
+                or operating_mode in {"creative_redesign", "experimental_art_direction"}
+            )
+        ):
             riso_params: dict[str, Any] = {
                 "blend": round(min(0.82, 0.38 + 0.30 * s), 2),
                 "levels": 4,
@@ -991,13 +1007,20 @@ def generate_candidates(
                 )
 
     seen: set[str] = set()
-    unique: list[CandidateConfig] = []
-    limit = _budget_limit(budget)
+    deduped: list[CandidateConfig] = []
     for c in candidates:
         sig = c.signature()
         if sig not in seen:
             seen.add(sig)
-            unique.append(c)
-        if len(unique) >= limit:
-            break
-    return unique
+            deduped.append(c)
+
+    limit = _budget_limit(budget)
+    if requested_strategy:
+        # Ensure original + explicitly requested strategy candidates are never truncated by fast budgets
+        prioritized = [
+            c for c in deduped if c.is_original or c.strategy == requested_strategy
+        ] + [
+            c for c in deduped if not c.is_original and c.strategy != requested_strategy
+        ]
+        return prioritized[:limit]
+    return deduped[:limit]

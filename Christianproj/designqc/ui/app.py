@@ -962,7 +962,7 @@ class DesignQCWindow(QMainWindow):
             style_id=style_id,
             strength=strength,
             allow_effects=self.chk_effects.isChecked(),
-            allow_composition=self.chk_composition.isChecked(),
+            allow_composition=self.chk_composition.isChecked() or self.chk_force_composition.isChecked(),
             preferred_tier=str(self.combo_tier.currentData()),
             optimizer_mode=str(self.combo_optimizer.currentData()),
             layer_roles=self._collect_layer_roles(),
